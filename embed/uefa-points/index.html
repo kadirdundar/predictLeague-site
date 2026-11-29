@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>UEFA Points Thresholds Widget — PredictLeague</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --w-bg: #FFFFFF; --w-bg2: #F5F5F7; --w-ink: #1D1D1F; --w-muted: #6E6E73;
+      --w-border: rgba(60,60,67,.14); --w-accent: #0071E3; --w-green: #16A34A;
+      --w-amber: #D97706; --w-red: #DC2626; --w-fill: rgba(120,120,128,.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+        --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+      }
+    }
+    :root[data-theme="dark"] {
+      --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+      --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+    }
+    html, body { background: transparent; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; color: var(--w-ink); -webkit-font-smoothing: antialiased; }
+    .w-card { container-type: inline-size; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 11px; }
+    .w-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .w-title { font-size: 14px; font-weight: 700; letter-spacing: -.015em; }
+    .w-badge { font-size: 11px; font-weight: 600; color: var(--w-muted); background: var(--w-fill); padding: 3px 8px; border-radius: 999px; }
+    .w-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .w-tab { border: 0; border-radius: 999px; background: var(--w-fill); color: var(--w-muted); font-family: inherit; font-size: 11.5px; font-weight: 600; padding: 5px 10px; cursor: pointer; }
+    .w-tab.active { background: var(--w-ink); color: var(--w-bg); }
+    .w-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    @container (max-width: 310px) { .w-grid2 { grid-template-columns: 1fr; } }
+    .w-stat { background: var(--w-bg2); border-radius: 12px; padding: 10px 12px; }
+    .w-stat b { display: block; font-size: 20px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .w-stat span { font-size: 11px; color: var(--w-muted); font-weight: 600; }
+    .w-stat small { display: block; font-size: 11px; color: var(--w-muted); margin-top: 2px; }
+    .w-table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .w-table th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--w-muted); padding: 4px 4px 6px; border-bottom: 1px solid var(--w-border); }
+    .w-table td { padding: 6px 4px; border-bottom: 1px solid var(--w-border); }
+    .w-table tr:last-child td { border-bottom: 0; }
+    .w-club { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--w-ink); text-decoration: none; }
+    .w-club:hover { color: var(--w-accent); }
+    .w-club img { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+    .w-input-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    @container (max-width: 320px) { .w-input-row { grid-template-columns: 1fr; } }
+    .w-input, .w-select { width: 100%; border: 1px solid var(--w-border); background: var(--w-bg2); color: var(--w-ink); border-radius: 10px; padding: 8px 10px; font-family: inherit; font-size: 14px; font-weight: 600; }
+    .w-bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .w-bar-lbl { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .w-bar-bg { height: 7px; border-radius: 999px; background: var(--w-fill); overflow: hidden; }
+    .w-bar-fg { height: 100%; border-radius: 999px; transition: width .25s ease; }
+    .w-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid var(--w-border); font-size: 11px; color: var(--w-muted); flex-wrap: wrap; }
+    .w-foot a { color: var(--w-accent); font-weight: 700; text-decoration: none; }
+    .w-foot a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+  <div class="w-card" id="widget-root">
+    
+    <div class="w-head">
+      <div class="w-title" id="w-heading">UEFA Points Thresholds 2026/27</div>
+      <div class="w-tabs" role="tablist">
+        <button type="button" class="w-tab active" data-comp="cl">UCL</button>
+        <button type="button" class="w-tab" data-comp="el">UEL</button>
+        <button type="button" class="w-tab" data-comp="ecl">UECL</button>
+      </div>
+    </div>
+    <div class="w-grid2">
+      <div class="w-stat"><span id="lbl-top8">Top 8 (R16 ≥90%)</span><b id="val-top8">—</b><small id="sub-top8"></small></div>
+      <div class="w-stat"><span id="lbl-top24">Play-off (Top 24 ≥90%)</span><b id="val-top24">—</b><small id="sub-top24"></small></div>
+    </div>
+    <table class="w-table">
+      <thead><tr><th id="th-club">Club</th><th id="th-pts">Pts</th><th id="th-t8">Top 8</th><th id="th-po">Top 24</th></tr></thead>
+      <tbody id="w-rows"></tbody>
+    </table>
+    <div class="w-foot">
+      <span id="w-meta">Poisson Monte Carlo</span>
+      <a id="w-cta" href="https://www.stagesimulator.com/" target="_blank" rel="noopener">Powered by PredictLeague →</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var theme = (p.get('theme') || 'auto').toLowerCase();
+      if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      
+      var DATA = {"cl":{"slug":"champions-league","short":"UCL","played":90,"total":144,"safe8":16,"coin8":16,"safe24":11,"coin24":10,"iters":4000,"updated":"2026-11-29","top":[{"slug":"real-madrid","name":"Real Madrid","short":"RMA","logo":"/images/logos/team_541.png","rank":1,"played":5,"gd":10,"pts":15,"top8":99.8,"playoff":0.1,"elim":0.0,"avgPts":21.2,"avgRank":1.7},{"slug":"paris-saint-germain","name":"Paris Saint Germain","short":"PSG","logo":"/images/logos/team_85.png","rank":2,"played":5,"gd":15,"pts":13,"top8":96.4,"playoff":3.6,"elim":0.0,"avgPts":19.0,"avgRank":3.0},{"slug":"como","name":"Como","short":"COM","logo":"/images/logos/uefa_79946.png","rank":3,"played":5,"gd":14,"pts":12,"top8":31.3,"playoff":68.7,"elim":0.0,"avgPts":13.9,"avgRank":10.8},{"slug":"barcelona","name":"Barcelona","short":"BAR","logo":"/images/logos/team_529.png","rank":4,"played":5,"gd":11,"pts":12,"top8":89.2,"playoff":10.8,"elim":0.0,"avgPts":17.5,"avgRank":4.7},{"slug":"liverpool","name":"Liverpool","short":"LIV","logo":"/images/logos/team_40.png","rank":5,"played":5,"gd":7,"pts":12,"top8":91.2,"playoff":8.8,"elim":0.0,"avgPts":17.8,"avgRank":4.6},{"slug":"real-betis","name":"Real Betis","short":"BET","logo":"/images/logos/team_543.png","rank":6,"played":5,"gd":4,"pts":12,"top8":52.7,"playoff":47.3,"elim":0.0,"avgPts":15.7,"avgRank":8.7}]},"el":{"slug":"europa-league","short":"UEL","played":90,"total":144,"safe8":16,"coin8":15,"safe24":10,"coin24":10,"iters":4000,"updated":"2026-11-29","top":[{"slug":"bournemouth","name":"Bournemouth","short":"BOU","logo":"/images/logos/team_1002.png","rank":1,"played":5,"gd":8,"pts":15,"top8":99.7,"playoff":0.3,"elim":0.0,"avgPts":20.5,"avgRank":2.1},{"slug":"juventus","name":"Juventus","short":"JUV","logo":"/images/logos/team_1005.png","rank":2,"played":5,"gd":10,"pts":13,"top8":98.0,"playoff":2.0,"elim":0.0,"avgPts":19.0,"avgRank":2.8},{"slug":"ferencvaros","name":"Ferencváros","short":"FTC","logo":"/images/logos/team_1029.png","rank":3,"played":5,"gd":8,"pts":13,"top8":68.2,"playoff":31.8,"elim":0.0,"avgPts":15.7,"avgRank":7.0},{"slug":"bayer-leverkusen","name":"Bayer Leverkusen","short":"B04","logo":"/images/logos/uefa_50109.png","rank":4,"played":5,"gd":9,"pts":12,"top8":94.7,"playoff":5.3,"elim":0.0,"avgPts":17.9,"avgRank":3.9},{"slug":"benfica","name":"Benfica","short":"SLB","logo":"/images/logos/team_1027.png","rank":5,"played":5,"gd":6,"pts":12,"top8":96.0,"playoff":4.0,"elim":0.0,"avgPts":18.4,"avgRank":3.6},{"slug":"union-sg","name":"Union SG","short":"USG","logo":"/images/logos/team_1024.png","rank":6,"played":5,"gd":8,"pts":11,"top8":49.7,"playoff":50.3,"elim":0.0,"avgPts":14.3,"avgRank":9.4}]},"ecl":{"slug":"conference-league","short":"UECL","played":72,"total":108,"safe8":13,"coin8":12,"safe24":8,"coin24":7,"iters":4000,"updated":"2026-11-29","top":[{"slug":"as-monaco","name":"AS Monaco","short":"ASM","logo":"/images/logos/team_91.png","rank":1,"played":4,"gd":7,"pts":12,"top8":99.8,"playoff":0.2,"elim":0.0,"avgPts":15.8,"avgRank":1.8},{"slug":"brighton","name":"Brighton","short":"BHA","logo":"/images/logos/team_51.png","rank":2,"played":4,"gd":9,"pts":10,"top8":81.9,"playoff":18.1,"elim":0.0,"avgPts":13.1,"avgRank":4.9},{"slug":"sint-truidense","name":"Sint-Truidense","short":"STV","logo":"/images/logos/uefa_52883.png","rank":3,"played":4,"gd":5,"pts":10,"top8":50.5,"playoff":49.5,"elim":0.0,"avgPts":12.0,"avgRank":8.2},{"slug":"ajax","name":"Ajax","short":"AJA","logo":"/images/logos/team_194.png","rank":4,"played":4,"gd":10,"pts":9,"top8":77.3,"playoff":22.7,"elim":0.0,"avgPts":12.5,"avgRank":5.7},{"slug":"panathinaikos","name":"Panathinaikos","short":"PAO","logo":"/images/logos/team_617.png","rank":5,"played":4,"gd":5,"pts":9,"top8":47.8,"playoff":52.2,"elim":0.0,"avgPts":11.3,"avgRank":9.3},{"slug":"fc-lugano","name":"FC Lugano","short":"LUG","logo":"/images/logos/team_606.png","rank":6,"played":4,"gd":5,"pts":9,"top8":61.2,"playoff":38.8,"elim":0.0,"avgPts":11.8,"avgRank":8.1}]}};
+      var lang = (p.get('lang') || 'tr').toLowerCase();
+      if (!['tr','en','de','es'].includes(lang)) lang = 'en';
+      document.documentElement.lang = lang;
+      var TR = {
+        tr: { h:'UEFA Puan Barajları 2026/27', t8:'İlk 8 (Son 16 ≥%90)', t24:'Play-off (İlk 24 ≥%90)',
+               coin:'~%50 şans: ', pts:'P', club:'Takım', uTop8:'İlk 8', uTop24:'İlk 24', suf:' puan',
+               sim:' simülasyon · 2026-11-29', cta:'PredictLeague ile tahmin yap →' },
+        en: { h:'UEFA Points Thresholds 2026/27', t8:'Top 8 (R16 ≥90%)', t24:'Play-off (Top 24 ≥90%)',
+               coin:'~50% odd: ', pts:'Pts', club:'Club', uTop8:'Top 8', uTop24:'Top 24', suf:' pts',
+               sim:' runs · 2026-11-29', cta:'Simulate on PredictLeague →' },
+        de: { h:'UEFA-Punktegrenzen 2026/27', t8:'Top 8 (AF ≥90%)', t24:'Play-off (Top 24 ≥90%)',
+               coin:'~50 % Chance: ', pts:'Pkt', club:'Klub', uTop8:'Top 8', uTop24:'Top 24', suf:' Pkt',
+               sim:' Läufe · 2026-11-29', cta:'Bei PredictLeague simulieren →' },
+        es: { h:'Puntos UEFA 2026/27', t8:'Top 8 (Octavos ≥90%)', t24:'Play-off (Top 24 ≥90%)',
+               coin:'~50% opc.: ', pts:'Pts', club:'Club', uTop8:'Top 8', uTop24:'Top 24', suf:' pts',
+               sim:' simul. · 2026-11-29', cta:'Simular en PredictLeague →' }
+      }[lang];
+      function pct(v) { if (v < 1 && v > 0) return '<1%'; if (v > 99 && v < 100) return '>99%'; return Math.round(v) + '%'; }
+      var comp = (p.get('comp') || 'cl').toLowerCase();
+      if (!DATA[comp]) comp = 'cl';
+      function render(c) {
+        comp = c;
+        var d = DATA[c];
+        document.querySelectorAll('.w-tab').forEach(function (b) { b.classList.toggle('active', b.dataset.comp === c); });
+        document.getElementById('w-heading').textContent = d.short + ' · ' + TR.h;
+        document.getElementById('lbl-top8').textContent = TR.t8;
+        document.getElementById('lbl-top24').textContent = TR.t24;
+        document.getElementById('val-top8').textContent = (d.safe8 ?? '—') + (d.safe8 !== null ? TR.suf : '');
+        document.getElementById('val-top24').textContent = (d.safe24 ?? '—') + (d.safe24 !== null ? TR.suf : '');
+        document.getElementById('sub-top8').textContent = d.coin8 !== null ? TR.coin + d.coin8 + TR.suf : '';
+        document.getElementById('sub-top24').textContent = d.coin24 !== null ? TR.coin + d.coin24 + TR.suf : '';
+        document.getElementById('th-club').textContent = TR.club;
+        document.getElementById('th-pts').textContent = TR.pts;
+        document.getElementById('th-t8').textContent = TR.uTop8;
+        document.getElementById('th-po').textContent = TR.uTop24;
+        var lp = lang === 'tr' ? '' : '/' + lang;
+        document.getElementById('w-rows').innerHTML = d.top.map(function (t) {
+          var href = 'https://www.stagesimulator.com' + lp + '/teams/' + c + '/' + t.slug + '/';
+          return '<tr><td><a class="w-club" href="' + href + '" target="_blank" rel="noopener"><img src="' + t.logo + '" alt="" loading="lazy" onerror="this.src=\'/favicon.png\'">' + t.name + '</a></td><td><strong>' + t.pts + '</strong></td><td style="color:var(--w-green);font-weight:700">' + pct(t.top8) + '</td><td>' + pct(Math.min(100, t.top8 + t.playoff)) + '</td></tr>';
+        }).join('');
+        document.getElementById('w-meta').textContent = d.played + '/' + d.total + ' · ' + d.iters.toLocaleString() + TR.sim;
+        var cta = document.getElementById('w-cta');
+        cta.textContent = TR.cta;
+        cta.href = 'https://www.stagesimulator.com/?comp=' + c + '&lang=' + lang;
+      }
+      document.querySelectorAll('.w-tab').forEach(function (b) { b.addEventListener('click', function () { render(b.dataset.comp); }); });
+      render(comp);
+    
+    })();
+  </script>
+</body>
+</html>

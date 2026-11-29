@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>YKS / LGS Kaç Net Kaç Sıralama Simülatörü (2024–2025)</title>
+  <meta name="description" content="TYT, AYT (SAY/EA/SÖZ) ve LGS netlerinle tahmini puanını ve 2024–2025 sıralama aralığını hesapla; her derste +5 net artışının etkisini gör." />
+  <link rel="canonical" href="https://www.stagesimulator.com/yks-simulator/" />
+  <base href="/" />
+  <!-- Blazor shell: the build fills these with the runtime preload and the fingerprinted file names (.NET 10) -->
+  <link href="_framework/dotnet.nbe79u2jmb.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=" />
+  <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.6ilbvndvcf.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.nbe79u2jmb.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.v2rwe8u38b.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/dotnet.js": "sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=",
+    "./_framework/dotnet.native.6ilbvndvcf.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
+    "./_framework/dotnet.native.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
+    "./_framework/dotnet.nbe79u2jmb.js": "sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=",
+    "./_framework/dotnet.runtime.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
+    "./_framework/dotnet.runtime.v2rwe8u38b.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U="
+  }
+}</script>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.stagesimulator.com/yks-simulator/" />
+  <meta property="og:title" content="YKS / LGS Kaç Net Kaç Sıralama Simülatörü (2024–2025)" />
+  <meta property="og:description" content="TYT, AYT (SAY/EA/SÖZ) ve LGS netlerinle tahmini puanını ve 2024–2025 sıralama aralığını hesapla; her derste +5 net artışının etkisini gör." />
+  <meta property="og:image" content="https://www.stagesimulator.com/og/yks-simulator.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://www.stagesimulator.com/og/yks-simulator.png" />
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <link rel="stylesheet" href="/css/icons.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/tools.css" />
+  <link href="PredictLeague.styles.css" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <script src="/js/analytics.js" async></script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "YKS / LGS Sıralama Simülatörü",
+      "url": "https://www.stagesimulator.com/yks-simulator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TRY"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "YKS ve LGS netlerinden sıralama aralığı nasıl tahmin edilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ÖSYM YKS'de lisans programları için %40 TYT ve %60 AYT ağırlığı, MEB LGS'de ise Türkçe/Matematik/Fen ×4 ve İnkılap/Din/İngilizce ×1 ağırlıkları uygulanır. Aynı puan sınav zorluğuna bağlı standart sapma nedeniyle yıldan yıla oynadığı için simülatör 2024 ve 2025 dağılımlarını kapsayan bir sıralama bandı üretir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AYT ve TYT'de +5 net artışı sıralamayı ne kadar etkiler?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SAY ve EA puan türlerinde her 1 AYT neti yaklaşık 3 ham puan getirirken 1 TYT neti yaklaşık 1,32 ham puan getirir; yani AYT'de +5 net, TYT'de +5 netin iki katından fazla etki yaratır. Simülatör tablosu her testte +5 netin seni tahmini kaç bin kişi öne taşıyacağını doğrudan hesaplar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "OBP ve kırık OBP yerleştirme puanını ne kadar değiştirir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "100 üzerinden diploma notu 5 ile çarpılıp 0,12 katsayısıyla puana eklenir (en fazla +60 puan). Önceki yıl yerleşen adaylarda bu katkı yarıya (×0,06, en fazla +30 puan) düşer."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; background: #F5F5F7; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: #1D1D1F; }
+    .tks-shell { max-width: 640px; margin: 0 auto; background: #F5F5F7; min-height: 100vh; padding: 24px 18px 60px; box-sizing: border-box; }
+    .tks-shell h1 { font-size: 32px; line-height: 1.05; letter-spacing: -.03em; margin: 8px 0 12px; }
+    .tks-shell h2 { font-size: 18px; margin: 22px 0 8px; }
+    .tks-shell p { font-size: 13.5px; line-height: 1.55; color: #6E6E73; margin: 0 0 10px; }
+    .tks-shell a { color: #0071E3; font-weight: 800; }
+    .tks-links { margin-top: 22px; font-size: 12px !important; }
+    .tks-links a { color: #6E6E73; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="tks-shell">
+      <div class="tk-badge">2024–2025 ÖSYM & MEB bandı · +5 net etkisi</div>
+      <h1>Kaç netle tahmini kaçıncı sıraya yerleşirsin?</h1>
+      <p>Kısa cevap: 93 diploma notuyla <strong>101 TYT + 68 AYT</strong> neti Y-SAY puanında <strong>494,4 puan</strong> ve 2024–2025 bandında <strong>1.970 – 4.645</strong> sıralama (Tıp bandı) getirir; LGS'de <strong>86 net</strong> ise <strong>483,9 puan</strong> ve <strong>%0,16 – %0,64</strong> dilimine karşılık gelir. Netlerini kaydırarak kendi bandını ve +5 net etkisini gör.</p>
+      <h2>2024–2025 YKS Yerleştirme Puanına Göre Tahmini Sıralama Bantları</h2>
+      <div style="overflow-x: auto;"><table class="tk-table"><thead><tr><th>Y-Puan</th><th>Sayısal (SAY)</th><th>Eşit Ağırlık (EA)</th><th>Sözel (SÖZ)</th><th>TYT (Önlisans)</th></tr></thead><tbody><tr><td>500 puan</td><td>1.400 – 3.500</td><td>180 – 550</td><td>120 – 350</td><td>1.200 – 3.400</td></tr><tr><td>475 puan</td><td>6.500 – 12.500</td><td>1.400 – 3.200</td><td>650 – 1.600</td><td>6.500 – 13.000</td></tr><tr><td>450 puan</td><td>16.000 – 26.000</td><td>5.500 – 10.500</td><td>2.200 – 5.200</td><td>17.000 – 29.000</td></tr><tr><td>425 puan</td><td>34.000 – 50.000</td><td>16.000 – 25.000</td><td>6.500 – 12.500</td><td>38.000 – 56.000</td></tr><tr><td>400 puan</td><td>60.000 – 82.000</td><td>34.000 – 46.000</td><td>15.000 – 25.000</td><td>70.000 – 98.000</td></tr><tr><td>350 puan</td><td>140.000 – 175.000</td><td>98.000 – 122.000</td><td>50.000 – 70.000</td><td>180.000 – 230.000</td></tr><tr><td>300 puan</td><td>255.000 – 305.000</td><td>205.000 – 245.000</td><td>120.000 – 155.000</td><td>355.000 – 450.000</td></tr></tbody></table></div>
+      <h2>Sınava ve hedefe göre hazır simülasyonlar</h2>
+      <p><a href="/yks-simulator/tyt-puan-siralama/">TYT Puan & Sıralama</a> · <a href="/yks-simulator/ayt-sayisal-siralama/">AYT Sayısal (SAY)</a> · <a href="/yks-simulator/ayt-esit-agirlik-siralama/">AYT Eşit Ağırlık (EA)</a> · <a href="/yks-simulator/ayt-sozel-siralama/">AYT Sözel (SÖZ)</a> · <a href="/yks-simulator/tip-icin-kac-net/">Tıp için kaç net?</a> · <a href="/yks-simulator/hukuk-icin-kac-net/">Hukuk için kaç net?</a> · <a href="/yks-simulator/lgs-puan-yuzdelik-dilim/">LGS Yüzdelik Dilim</a></p>
+      <h2>YKS ve LGS netlerinden sıralama aralığı nasıl tahmin edilir?</h2><p>ÖSYM YKS'de lisans programları için %40 TYT ve %60 AYT ağırlığı, MEB LGS'de ise Türkçe/Matematik/Fen ×4 ve İnkılap/Din/İngilizce ×1 ağırlıkları uygulanır. Aynı puan sınav zorluğuna bağlı standart sapma nedeniyle yıldan yıla oynadığı için simülatör 2024 ve 2025 dağılımlarını kapsayan bir sıralama bandı üretir.</p><h2>AYT ve TYT'de +5 net artışı sıralamayı ne kadar etkiler?</h2><p>SAY ve EA puan türlerinde her 1 AYT neti yaklaşık 3 ham puan getirirken 1 TYT neti yaklaşık 1,32 ham puan getirir; yani AYT'de +5 net, TYT'de +5 netin iki katından fazla etki yaratır. Simülatör tablosu her testte +5 netin seni tahmini kaç bin kişi öne taşıyacağını doğrudan hesaplar.</p><h2>OBP ve kırık OBP yerleştirme puanını ne kadar değiştirir?</h2><p>100 üzerinden diploma notu 5 ile çarpılıp 0,12 katsayısıyla puana eklenir (en fazla +60 puan). Önceki yıl yerleşen adaylarda bu katkı yarıya (×0,06, en fazla +30 puan) düşer.</p>
+      <p class="tks-links"><a href="/salary/">Maaş Karşılaştırıcı</a> · <a href="/gross-to-net/">Brütten Nete & Vergi</a> · <a href="/inflation/">Enflasyon Hesaplama</a> · <a href="/minimum-wage/">Asgari Ücret</a> · <a href="/what-if/">Ya O Gün Alsaydım</a> · <a href="/habit-cost/">Alışkanlık Maliyeti</a> · <a href="/life-in-weeks/">Hayat Takvimi</a> · <a href="/loan-erosion/">Taksit Erime</a> · <a href="/rent-vs-buy/">Ev mi Yatırım mı</a> · <a href="/car-vs-invest/">Araba mı Yatırım mı</a> · <a href="/income-percentile/">Gelir Dilimi</a> · <a href="/passive-income/">Pasif Gelir</a> · <a href="/savings-goal/">Birikim Hedefi</a> · <a href="/embed/">Embed Widget'lar</a></p>
+      <p class="tks-links"><a href="/">Futbol</a> · <a href="/draw-simulator/">Play-off Kura</a> · <a href="/fixtures/">Fikstürler</a> · <a href="/finance/">Finans</a> · <a href="/money-size/">Paranın Boyutu</a> · <a href="/inflation/">Enflasyon</a> · <a href="/embed/">Embed Widget'lar</a> · <a href="/simulators/">Tüm Simülatörler</a> · <a href="/privacy/">Gizlilik</a></p>
+    </div>
+  </div>
+
+  <script src="/js/share.js"></script>
+  <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+</body>
+</html>

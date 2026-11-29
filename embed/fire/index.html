@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>FIRE Passive Income Widget — StageSimulator</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --w-bg: #FFFFFF; --w-bg2: #F5F5F7; --w-ink: #1D1D1F; --w-muted: #6E6E73;
+      --w-border: rgba(60,60,67,.14); --w-accent: #0071E3; --w-green: #16A34A;
+      --w-amber: #D97706; --w-red: #DC2626; --w-fill: rgba(120,120,128,.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+        --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+      }
+    }
+    :root[data-theme="dark"] {
+      --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+      --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+    }
+    html, body { background: transparent; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; color: var(--w-ink); -webkit-font-smoothing: antialiased; }
+    .w-card { container-type: inline-size; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 11px; }
+    .w-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .w-title { font-size: 14px; font-weight: 700; letter-spacing: -.015em; }
+    .w-badge { font-size: 11px; font-weight: 600; color: var(--w-muted); background: var(--w-fill); padding: 3px 8px; border-radius: 999px; }
+    .w-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .w-tab { border: 0; border-radius: 999px; background: var(--w-fill); color: var(--w-muted); font-family: inherit; font-size: 11.5px; font-weight: 600; padding: 5px 10px; cursor: pointer; }
+    .w-tab.active { background: var(--w-ink); color: var(--w-bg); }
+    .w-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    @container (max-width: 310px) { .w-grid2 { grid-template-columns: 1fr; } }
+    .w-stat { background: var(--w-bg2); border-radius: 12px; padding: 10px 12px; }
+    .w-stat b { display: block; font-size: 20px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .w-stat span { font-size: 11px; color: var(--w-muted); font-weight: 600; }
+    .w-stat small { display: block; font-size: 11px; color: var(--w-muted); margin-top: 2px; }
+    .w-table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .w-table th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--w-muted); padding: 4px 4px 6px; border-bottom: 1px solid var(--w-border); }
+    .w-table td { padding: 6px 4px; border-bottom: 1px solid var(--w-border); }
+    .w-table tr:last-child td { border-bottom: 0; }
+    .w-club { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--w-ink); text-decoration: none; }
+    .w-club:hover { color: var(--w-accent); }
+    .w-club img { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+    .w-input-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    @container (max-width: 320px) { .w-input-row { grid-template-columns: 1fr; } }
+    .w-input, .w-select { width: 100%; border: 1px solid var(--w-border); background: var(--w-bg2); color: var(--w-ink); border-radius: 10px; padding: 8px 10px; font-family: inherit; font-size: 14px; font-weight: 600; }
+    .w-bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .w-bar-lbl { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .w-bar-bg { height: 7px; border-radius: 999px; background: var(--w-fill); overflow: hidden; }
+    .w-bar-fg { height: 100%; border-radius: 999px; transition: width .25s ease; }
+    .w-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid var(--w-border); font-size: 11px; color: var(--w-muted); flex-wrap: wrap; }
+    .w-foot a { color: var(--w-accent); font-weight: 700; text-decoration: none; }
+    .w-foot a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+  <div class="w-card" id="widget-root">
+    
+    <div class="w-head">
+      <div class="w-title" id="f-title">FIRE Passive Income Calculator</div>
+      <div class="w-tabs" id="f-swrs">
+        <button type="button" class="w-tab active" data-swr="4">4%</button>
+        <button type="button" class="w-tab" data-swr="5">5%</button>
+        <button type="button" class="w-tab" data-swr="6">6%</button>
+      </div>
+    </div>
+    <div class="w-input-row">
+      <input id="f-amt" class="w-input" type="number" min="100" step="250" value="4000" aria-label="Monthly passive income" />
+      <select id="f-cur" class="w-select" aria-label="Currency">
+        <option value="USD">USD ($)</option>
+        <option value="EUR">EUR (€)</option>
+        <option value="TRY">TRY (TL)</option>
+      </select>
+    </div>
+    <div class="w-stat">
+      <span id="f-res-lbl">Required FIRE portfolio</span>
+      <b id="f-res-val">—</b>
+      <small id="f-res-sub">—</small>
+    </div>
+    <div class="w-foot">
+      <span id="f-note">4% rule · 25× annual</span>
+      <a id="f-cta" href="https://www.stagesimulator.com/en/passive-income/" target="_blank" rel="noopener">Full FIRE timeline →</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var theme = (p.get('theme') || 'auto').toLowerCase();
+      if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      
+      var lang = (p.get('lang') || 'en').toLowerCase();
+      if (!['tr','en','de','es'].includes(lang)) lang = 'en';
+      document.documentElement.lang = lang;
+      var TR = {
+        tr: { title:'Pasif Gelir & FIRE Hesaplayıcı', lbl:'Gereken finansal özgürlük sermayesi', sub:' yıllık harcama · Aylık ', note:'%4 Kuralı · Enflasyona dayanıklı', cta:'Yıl hesabı yap →' },
+        en: { title:'FIRE Passive Income Calculator', lbl:'Required portfolio for early retirement', sub:'× annual spend · ', note:'Inflation-adjusted real yield', cta:'Calculate years to FIRE →' },
+        de: { title:'FIRE-Rechner (Passives Einkommen)', lbl:'Benötigtes Kapital für finanzielle Freiheit', sub:'× Jahresbedarf · ', note:'Reale Entnahmerate', cta:'Jahre bis FIRE berechnen →' },
+        es: { title:'Calculadora FIRE (Ingresos Pasivos)', lbl:'Capital necesario para vivir de rentas', sub:'× gasto anual · ', note:'Tasa de retiro real', cta:'Calcular años hasta FIRE →' }
+      }[lang];
+      var curEl = document.getElementById('f-cur');
+      var amtEl = document.getElementById('f-amt');
+      var swr = Number(p.get('swr')) || 4;
+      if ([4,5,6].indexOf(swr) === -1) swr = 4;
+      var qCur = (p.get('currency') || (lang === 'tr' ? 'try' : (lang === 'en' ? 'usd' : 'eur'))).toUpperCase();
+      if (['USD','EUR','TRY'].indexOf(qCur) >= 0) curEl.value = qCur;
+      amtEl.value = Number(p.get('monthly')) || (curEl.value === 'TRY' ? 50000 : (curEl.value === 'EUR' ? 3000 : 4000));
+      document.getElementById('f-title').textContent = TR.title;
+      document.getElementById('f-res-lbl').textContent = TR.lbl;
+      document.getElementById('f-note').textContent = TR.note;
+      var cta = document.getElementById('f-cta');
+      cta.textContent = TR.cta;
+      cta.href = 'https://www.stagesimulator.com' + (lang === 'tr' ? '' : '/' + lang) + '/passive-income/';
+      function fmtM(v, c) {
+        var loc = lang === 'en' ? 'en-US' : 'de-DE';
+        var sym = c === 'USD' ? '$' : (c === 'EUR' ? '€' : ' TL');
+        if (c === 'TRY') return Math.round(v).toLocaleString('tr-TR') + ' TL';
+        return lang === 'en' ? sym + Math.round(v).toLocaleString(loc) : Math.round(v).toLocaleString(loc) + ' ' + sym;
+      }
+      function calc() {
+        var m = Math.max(0, Number(amtEl.value) || 0);
+        var cap = (m * 12) / (swr / 100);
+        var mult = (100 / swr).toFixed(1).replace('.0', '');
+        document.getElementById('f-res-val').textContent = fmtM(cap, curEl.value);
+        document.getElementById('f-res-sub').textContent = mult + TR.sub + fmtM(m, curEl.value);
+        document.querySelectorAll('#f-swrs .w-tab').forEach(function (b) { b.classList.toggle('active', Number(b.dataset.swr) === swr); });
+      }
+      document.querySelectorAll('#f-swrs .w-tab').forEach(function (b) { b.addEventListener('click', function () { swr = Number(b.dataset.swr); calc(); }); });
+      amtEl.addEventListener('input', calc);
+      curEl.addEventListener('change', calc);
+      calc();
+    
+    })();
+  </script>
+</body>
+</html>

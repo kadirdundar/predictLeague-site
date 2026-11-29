@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Turkish Inflation Calculator Widget — StageSimulator</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --w-bg: #FFFFFF; --w-bg2: #F5F5F7; --w-ink: #1D1D1F; --w-muted: #6E6E73;
+      --w-border: rgba(60,60,67,.14); --w-accent: #0071E3; --w-green: #16A34A;
+      --w-amber: #D97706; --w-red: #DC2626; --w-fill: rgba(120,120,128,.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+        --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+      }
+    }
+    :root[data-theme="dark"] {
+      --w-bg: #111318; --w-bg2: #1C1F26; --w-ink: #F5F5F7; --w-muted: #A1A1A6;
+      --w-border: rgba(255,255,255,.12); --w-accent: #2997FF; --w-fill: rgba(255,255,255,.10);
+    }
+    html, body { background: transparent; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; color: var(--w-ink); -webkit-font-smoothing: antialiased; }
+    .w-card { container-type: inline-size; background: var(--w-bg); border: 1px solid var(--w-border); border-radius: 16px; padding: 14px 16px; display: flex; flex-direction: column; gap: 11px; }
+    .w-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .w-title { font-size: 14px; font-weight: 700; letter-spacing: -.015em; }
+    .w-badge { font-size: 11px; font-weight: 600; color: var(--w-muted); background: var(--w-fill); padding: 3px 8px; border-radius: 999px; }
+    .w-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .w-tab { border: 0; border-radius: 999px; background: var(--w-fill); color: var(--w-muted); font-family: inherit; font-size: 11.5px; font-weight: 600; padding: 5px 10px; cursor: pointer; }
+    .w-tab.active { background: var(--w-ink); color: var(--w-bg); }
+    .w-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    @container (max-width: 310px) { .w-grid2 { grid-template-columns: 1fr; } }
+    .w-stat { background: var(--w-bg2); border-radius: 12px; padding: 10px 12px; }
+    .w-stat b { display: block; font-size: 20px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .w-stat span { font-size: 11px; color: var(--w-muted); font-weight: 600; }
+    .w-stat small { display: block; font-size: 11px; color: var(--w-muted); margin-top: 2px; }
+    .w-table { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .w-table th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--w-muted); padding: 4px 4px 6px; border-bottom: 1px solid var(--w-border); }
+    .w-table td { padding: 6px 4px; border-bottom: 1px solid var(--w-border); }
+    .w-table tr:last-child td { border-bottom: 0; }
+    .w-club { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--w-ink); text-decoration: none; }
+    .w-club:hover { color: var(--w-accent); }
+    .w-club img { width: 16px; height: 16px; object-fit: contain; flex-shrink: 0; }
+    .w-input-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+    @container (max-width: 320px) { .w-input-row { grid-template-columns: 1fr; } }
+    .w-input, .w-select { width: 100%; border: 1px solid var(--w-border); background: var(--w-bg2); color: var(--w-ink); border-radius: 10px; padding: 8px 10px; font-family: inherit; font-size: 14px; font-weight: 600; }
+    .w-bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .w-bar-lbl { display: flex; justify-content: space-between; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .w-bar-bg { height: 7px; border-radius: 999px; background: var(--w-fill); overflow: hidden; }
+    .w-bar-fg { height: 100%; border-radius: 999px; transition: width .25s ease; }
+    .w-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid var(--w-border); font-size: 11px; color: var(--w-muted); flex-wrap: wrap; }
+    .w-foot a { color: var(--w-accent); font-weight: 700; text-decoration: none; }
+    .w-foot a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+  <div class="w-card" id="widget-root">
+    
+    <div class="w-head">
+      <div class="w-title" id="i-title">Enflasyon Hesaplayıcı (TÜFE)</div>
+      <span class="w-badge" id="i-badge">2005–2026</span>
+    </div>
+    <div class="w-input-row">
+      <input id="i-amt" class="w-input" type="number" min="1" step="100" value="1000" aria-label="Amount" />
+      <select id="i-yr" class="w-select" aria-label="Year"></select>
+    </div>
+    <div class="w-stat">
+      <span id="i-res-lbl">Bugünkü alım gücü karşılığı</span>
+      <b id="i-res-val">—</b>
+      <small id="i-res-mul">—</small>
+    </div>
+    <div class="w-foot">
+      <span id="i-src">TÜİK TÜFE · 2026-10</span>
+      <a id="i-cta" href="https://www.stagesimulator.com/inflation/" target="_blank" rel="noopener">StageSimulator Enflasyon →</a>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var theme = (p.get('theme') || 'auto').toLowerCase();
+      if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
+      
+      var CPI = {"2005":100.55,"2006":108.515,"2007":119.3034,"2008":129.0587,"2009":141.3267,"2010":152.8907,"2011":160.3869,"2012":177.4268,"2013":190.3886,"2014":205.1628,"2015":220.009,"2016":241.087,"2017":263.2964,"2018":290.5754,"2019":349.6915,"2020":392.1765,"2021":450.788,"2022":670.2483,"2023":1056.8065,"2024":1742.2515,"2025":2475.9776,"2026":3235.1554};
+      var LATEST = 3934.5639;
+      var lang = (p.get('lang') || 'tr').toLowerCase() === 'en' ? 'en' : 'tr';
+      document.documentElement.lang = lang;
+      var TR = lang === 'tr'
+        ? { title:'Türkiye Enflasyon Hesaplayıcı (TÜFE)', badge:'TÜİK Resmi Seri', lbl:'Bugünkü alım gücü karşılığı',
+             mul:' katı fiyat artışı', src:'Son TÜFE: 2026-10', cta:'Detaylı grafik & yıl seç →' }
+        : { title:'Turkish CPI Inflation Calculator', badge:'Official TurkStat CPI', lbl:'Equivalent purchasing power today',
+             mul:'× cumulative price increase', src:'Latest CPI: 2026-10', cta:'Full chart & monthly dates →' };
+      document.getElementById('i-title').textContent = TR.title;
+      document.getElementById('i-badge').textContent = TR.badge;
+      document.getElementById('i-res-lbl').textContent = TR.lbl;
+      document.getElementById('i-src').textContent = TR.src;
+      document.getElementById('i-cta').textContent = TR.cta;
+      var yrSel = document.getElementById('i-yr');
+      Object.keys(CPI).sort().reverse().forEach(function (y) {
+        var o = document.createElement('option'); o.value = y; o.textContent = y; yrSel.appendChild(o);
+      });
+      var amtIn = document.getElementById('i-amt');
+      if (p.get('amount')) amtIn.value = Math.max(1, Number(p.get('amount')) || 1000);
+      yrSel.value = CPI[p.get('year')] ? p.get('year') : '2015';
+      function calc() {
+        var amt = Math.max(0, Number(amtIn.value) || 0);
+        var ratio = LATEST / (CPI[yrSel.value] || LATEST);
+        var eq = Math.round(amt * ratio);
+        var loc = lang === 'tr' ? 'tr-TR' : 'en-US';
+        document.getElementById('i-res-val').textContent = eq.toLocaleString(loc) + ' TL';
+        document.getElementById('i-res-mul').textContent = ratio.toFixed(1).replace('.', lang === 'tr' ? ',' : '.') + TR.mul;
+      }
+      amtIn.addEventListener('input', calc);
+      yrSel.addEventListener('change', calc);
+      calc();
+    
+    })();
+  </script>
+</body>
+</html>

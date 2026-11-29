@@ -98,6 +98,30 @@
     cursor: pointer;
 }
 
+.tk-lang-group {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.tk-lang-btn {
+    border: 0;
+    border-radius: 980px;
+    background: var(--tk-fill);
+    color: var(--tk-ink-2);
+    font-family: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 9px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+}
+
+.tk-lang-btn.active {
+    background: var(--tk-ink);
+    color: var(--tk-bg);
+}
+
 .tk-content {
     max-width: 640px;
     margin: 0 auto;

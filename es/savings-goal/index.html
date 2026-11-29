@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Calculadora de Meta de Ahorro: ¿Cuánto Ahorrar Cada Mes?</title>
+  <meta name="description" content="Calcula cuánto ahorrar al mes para tu objetivo con interés compuesto. Al 7%, 500.000 € en 15 años requieren 1.578 €/mes." />
+  <link rel="canonical" href="https://www.stagesimulator.com/es/savings-goal/" />
+  <link rel="alternate" hreflang="tr" href="https://www.stagesimulator.com/savings-goal/" />
+  <link rel="alternate" hreflang="en" href="https://www.stagesimulator.com/en/savings-goal/" />
+  <link rel="alternate" hreflang="de" href="https://www.stagesimulator.com/de/savings-goal/" />
+  <link rel="alternate" hreflang="es" href="https://www.stagesimulator.com/es/savings-goal/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.stagesimulator.com/en/savings-goal/" />
+  <base href="/" />
+  <link href="_framework/dotnet.nbe79u2jmb.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=" />
+  <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.6ilbvndvcf.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.nbe79u2jmb.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.v2rwe8u38b.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
+    "./_framework/dotnet.js": "sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=",
+    "./_framework/dotnet.native.6ilbvndvcf.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
+    "./_framework/dotnet.native.js": "sha256-YvNi2Q+yHnXi8iT7ROza0OEWWv2tCpuTI2Ggaeura3U=",
+    "./_framework/dotnet.nbe79u2jmb.js": "sha256-QwWqwrgag3h0MBPikzEbw73Pm12bKDGT7agb6C5xP/E=",
+    "./_framework/dotnet.runtime.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
+    "./_framework/dotnet.runtime.v2rwe8u38b.js": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U="
+  }
+}</script>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.stagesimulator.com/es/savings-goal/" />
+  <meta property="og:title" content="Calculadora de Meta de Ahorro: ¿Cuánto Ahorrar Cada Mes?" />
+  <meta property="og:description" content="Calcula cuánto ahorrar al mes para tu objetivo con interés compuesto. Al 7%, 500.000 € en 15 años requieren 1.578 €/mes." />
+  <meta property="og:image" content="https://www.stagesimulator.com/og/savings-goal-es.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://www.stagesimulator.com/og/savings-goal-es.png" />
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <link rel="stylesheet" href="/css/icons.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <link rel="stylesheet" href="css/tools.css" />
+  <link href="PredictLeague.styles.css" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <script src="/js/analytics.js" async></script>
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Calculadora de Meta de Ahorro",
+      "url": "https://www.stagesimulator.com/es/savings-goal/",
+      "inLanguage": "es",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calcula el ahorro mensual necesario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se aplica la fórmula inversa del valor futuro: cuota = (objetivo − capital inicial × (1 + i)ⁿ) × i / ((1 + i)ⁿ − 1), donde i es la tasa mensual y n el número de meses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo influye la inflación en una meta a largo plazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Al activar el ajuste por inflación, el importe final aumenta cada año según la inflación elegida para proteger tu capacidad de compra real."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; background: #F5F5F7; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; color: #1D1D1F; }
+    .tks-shell { max-width: 640px; margin: 0 auto; background: #F5F5F7; min-height: 100vh; padding: 24px 18px 60px; box-sizing: border-box; }
+    .tks-shell h1 { font-size: 32px; line-height: 1.05; letter-spacing: -.03em; margin: 8px 0 12px; }
+    .tks-shell h2 { font-size: 18px; margin: 22px 0 8px; }
+    .tks-shell p { font-size: 13.5px; line-height: 1.55; color: #6E6E73; margin: 0 0 10px; }
+    .tks-shell a { color: #0071E3; font-weight: 800; }
+    .tks-links { margin-top: 22px; font-size: 12px !important; }
+    .tks-links a { color: #6E6E73; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <div class="tks-shell">
+      <div class="tk-badge">Interés compuesto a la inversa</div>
+      <h1>¿Cuánto debo ahorrar cada mes para mi meta?</h1>
+      <p>Respuesta rápida: partiendo de cero al 7% anual, juntar 500.000 € en 15 años exige unos 1.578 € al mes (sin rentabilidad harían falta 2.778 €).</p>
+      <h2>Ahorro mensual necesario al 7% de rentabilidad anual</h2>
+      <div style="overflow-x: auto;"><table class="tk-table"><thead><tr><th>Objetivo</th><th>5 años</th><th>10 años</th><th>20 años</th></tr></thead><tbody><tr><td>100.000 €</td><td>1.397 €</td><td>578 €</td><td>192 €</td></tr><tr><td>250.000 €</td><td>3.492 €</td><td>1.445 €</td><td>480 €</td></tr><tr><td>500.000 €</td><td>6.984 €</td><td>2.889 €</td><td>960 €</td></tr><tr><td>1 M €</td><td>13.968 €</td><td>5.778 €</td><td>1.920 €</td></tr></tbody></table></div>
+      <h2>Metas de ahorro populares</h2>
+      <p><a href="/es/savings-goal/ahorrar-100000-euros/">Ahorrar 100.000 €</a> · <a href="/es/savings-goal/ahorrar-500000-euros/">Ahorrar 500.000 €</a> · <a href="/es/savings-goal/ahorrar-1-millon/">Ahorrar 1 millón €</a> · <a href="/es/savings-goal/entrada-vivienda/">Entrada vivienda (60.000 €)</a> · <a href="/es/savings-goal/fondo-de-emergencia/">Fondo de emergencia</a></p>
+      <p><a href="/es/passive-income/">Siguiente paso: ¿cuánta renta pasiva genera tu capital? →</a></p>
+      <h2>¿Cómo se calcula el ahorro mensual necesario?</h2><p>Se aplica la fórmula inversa del valor futuro: cuota = (objetivo − capital inicial × (1 + i)ⁿ) × i / ((1 + i)ⁿ − 1), donde i es la tasa mensual y n el número de meses.</p><h2>¿Cómo influye la inflación en una meta a largo plazo?</h2><p>Al activar el ajuste por inflación, el importe final aumenta cada año según la inflación elegida para proteger tu capacidad de compra real.</p>
+      <p class="tks-links"><a href="/es/passive-income/">Calculadora FIRE</a> · <a href="/es/habit-cost/">Factor Latte</a> · <a href="/es/life-in-weeks/">Vida en Semanas</a> · <a href="/es/finance/">Spend It All</a> · <a href="/es/money-size/">Tamaño del Dinero</a> · <a href="/es/draw-simulator/">Sorteo UEFA</a> · <a href="/?lang=es">PredictLeague</a> · <a href="/en/embed/">Embed Widgets</a> · <a href="/privacy/">Privacidad</a></p>
+    </div>
+  </div>
+
+  <script src="/js/share.js"></script>
+  <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+</body>
+</html>
