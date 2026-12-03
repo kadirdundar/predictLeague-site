@@ -72,7 +72,7 @@
       <small id="i-res-mul">—</small>
     </div>
     <div class="w-foot">
-      <span id="i-src">TÜİK TÜFE · 2026-10</span>
+      <span id="i-src">TÜİK TÜFE · 2026-11</span>
       <a id="i-cta" href="https://www.stagesimulator.com/inflation/" target="_blank" rel="noopener">StageSimulator Enflasyon →</a>
     </div>
   </div>
@@ -83,14 +83,14 @@
       if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
       
       var CPI = {"2005":100.55,"2006":108.515,"2007":119.3034,"2008":129.0587,"2009":141.3267,"2010":152.8907,"2011":160.3869,"2012":177.4268,"2013":190.3886,"2014":205.1628,"2015":220.009,"2016":241.087,"2017":263.2964,"2018":290.5754,"2019":349.6915,"2020":392.1765,"2021":450.788,"2022":670.2483,"2023":1056.8065,"2024":1742.2515,"2025":2475.9776,"2026":3235.1554};
-      var LATEST = 3934.5639;
+      var LATEST = 3978.2376;
       var lang = (p.get('lang') || 'tr').toLowerCase() === 'en' ? 'en' : 'tr';
       document.documentElement.lang = lang;
       var TR = lang === 'tr'
         ? { title:'Türkiye Enflasyon Hesaplayıcı (TÜFE)', badge:'TÜİK Resmi Seri', lbl:'Bugünkü alım gücü karşılığı',
-             mul:' katı fiyat artışı', src:'Son TÜFE: 2026-10', cta:'Detaylı grafik & yıl seç →' }
+             mul:' katı fiyat artışı', src:'Son TÜFE: 2026-11', cta:'Detaylı grafik & yıl seç →' }
         : { title:'Turkish CPI Inflation Calculator', badge:'Official TurkStat CPI', lbl:'Equivalent purchasing power today',
-             mul:'× cumulative price increase', src:'Latest CPI: 2026-10', cta:'Full chart & monthly dates →' };
+             mul:'× cumulative price increase', src:'Latest CPI: 2026-11', cta:'Full chart & monthly dates →' };
       document.getElementById('i-title').textContent = TR.title;
       document.getElementById('i-badge').textContent = TR.badge;
       document.getElementById('i-res-lbl').textContent = TR.lbl;
