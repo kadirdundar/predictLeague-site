@@ -662,3 +662,33 @@
 .mw-ctas { display: flex; flex-direction: column; gap: 10px; margin: 22px 0 8px; }
 .mw-ctas .mw-cta { display: flex; justify-content: space-between; align-items: center; min-height: 52px; padding: 0 18px; border-radius: 14px; font-weight: 800; font-size: 15px; text-decoration: none; background: var(--tk-surface, #FFFFFF); color: var(--tk-ink, #1D1D1F); border: 1px solid var(--tk-sep, rgba(60, 60, 67, 0.14)); }
 .mw-ctas .mw-cta.primary { background: #0B3D91; color: #FFFFFF; border-color: #0B3D91; }
+
+/* ---- /loan-erosion/: salary-share layout (two donuts, threshold callout, share bars) ---- */
+.tk-outer { --le-ok: #0F766E; --le-hot: #C2410C; --le-ok-soft: #ECFDF5; --le-ok-ink: #064E3B; }
+@media (prefers-color-scheme: dark) {
+    .tk-outer { --le-ok: #2DD4BF; --le-hot: #FB923C; --le-ok-soft: rgba(45, 212, 191, 0.14); --le-ok-ink: #99F6E4; }
+}
+.le-kicker { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--tk-ink-2, #57606A); margin-bottom: 6px; }
+.le-donuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 18px 0 0; }
+.le-donut-card { border: 1px solid var(--tk-sep, #D0D7DE); background: var(--tk-surface, #FFFFFF); border-radius: 16px; padding: 16px 10px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.le-donut { width: 112px; height: 112px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.le-donut-hole { width: 80px; height: 80px; border-radius: 50%; background: var(--tk-surface, #FFFFFF); display: flex; align-items: center; justify-content: center; font-family: var(--tk-display, sans-serif); font-size: 21px; font-weight: 800; color: var(--tk-ink, #111418); }
+.le-donut-t { font-size: 14px; font-weight: 700; color: var(--tk-ink, #111418); }
+.le-donut-d { font-size: 12px; color: var(--tk-ink-2, #57606A); }
+.le-callout { margin: 14px 0 0; background: var(--le-ok-soft, #ECFDF5); color: var(--le-ok-ink, #064E3B); border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.5; }
+.le-h2 { margin: 28px 0 4px; font-size: 21px; font-weight: 800; letter-spacing: -.01em; color: var(--tk-ink, #111418); }
+.le-sub { margin: 0 0 14px; font-size: 13px; color: var(--tk-ink-2, #57606A); }
+.le-bars { display: flex; flex-direction: column; gap: 10px; }
+.le-bar-row { display: grid; grid-template-columns: 64px minmax(0, 1fr) 50px 84px; gap: 8px; align-items: center; font-size: 13px; color: var(--tk-ink, #111418); }
+.le-bar-row .le-m { font-weight: 700; }
+.le-track { height: 20px; background: var(--tk-fill, #E9ECEF); border-radius: 6px; overflow: hidden; }
+.le-fill { height: 20px; border-radius: 6px; }
+.le-bar-row .le-p { font-weight: 800; text-align: right; }
+.le-bar-row .le-v { text-align: right; color: var(--tk-ink-2, #30363D); white-space: nowrap; }
+.le-card { margin: 0; }
+.le-totals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 20px 0 16px; }
+.le-total { border-top: 3px solid var(--tk-ink, #111418); padding-top: 10px; }
+.le-total.real { border-top-color: var(--le-ok, #0F766E); }
+.le-total-l { font-size: 12px; font-weight: 700; letter-spacing: .03em; color: var(--tk-ink-2, #57606A); }
+.le-total-v { font-family: var(--tk-display, sans-serif); font-size: 22px; font-weight: 800; margin-top: 4px; color: var(--tk-ink, #111418); }
+.le-total-d { font-size: 12px; color: var(--tk-ink-2, #57606A); margin-top: 2px; }
