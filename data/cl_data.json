@@ -1268,9 +1268,9 @@
       "awayTeamId": 209,
       "week": 6,
       "kickoff": "2026-12-08T17:45:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "isFinished": true
     },
     {
       "id": 110,
@@ -1278,9 +1278,9 @@
       "awayTeamId": 4160,
       "week": 6,
       "kickoff": "2026-12-08T17:45:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "isFinished": true
     },
     {
       "id": 55,
@@ -1288,9 +1288,9 @@
       "awayTeamId": 645,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "isFinished": true
     },
     {
       "id": 57,
@@ -1298,9 +1298,9 @@
       "awayTeamId": 50,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isFinished": true
     },
     {
       "id": 81,
@@ -1308,9 +1308,9 @@
       "awayTeamId": 560,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 3,
+      "awayGoals": 5,
+      "isFinished": true
     },
     {
       "id": 115,
@@ -1318,9 +1318,9 @@
       "awayTeamId": 173,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isFinished": true
     },
     {
       "id": 122,
@@ -1328,9 +1328,9 @@
       "awayTeamId": 228,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "isFinished": true
     },
     {
       "id": 136,
@@ -1338,9 +1338,9 @@
       "awayTeamId": 569,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "isFinished": true
     },
     {
       "id": 142,
@@ -1348,9 +1348,9 @@
       "awayTeamId": 85,
       "week": 6,
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeGoals": null,
-      "awayGoals": null,
-      "isFinished": false
+      "homeGoals": 1,
+      "awayGoals": 1,
+      "isFinished": true
     },
     {
       "id": 24,
