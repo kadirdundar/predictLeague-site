@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Sparta Praha Avrupa Ligi Rakipleri: Fikstür ve Tur Şansı</title>
+  <title>Sparta Praha Avrupa Ligi Rakipleri, Maçları ve Fikstürü</title>
   <meta name="description" content="Sparta Praha Avrupa Ligi'nde 31. sırada (4 puan): İlk 8 şansı %0, tur şansı %10. 2026/27 rakipleri, fikstür ve simülatör." />
   <meta name="keywords" content="Sparta Praha fikstürü, Sparta Praha UEL maçları, Sparta Praha rakipleri, Sparta Praha puan durumu, UEFA Europa League simülatörü, puan durumu hesaplama" />
   <link rel="canonical" href="https://www.stagesimulator.com/teams/el/sparta-praha/" />
@@ -16,7 +16,7 @@
   
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.stagesimulator.com/teams/el/sparta-praha/" />
-  <meta property="og:title" content="Sparta Praha Avrupa Ligi Rakipleri: Fikstür ve Tur Şansı" />
+  <meta property="og:title" content="Sparta Praha Avrupa Ligi Rakipleri, Maçları ve Fikstürü" />
   <meta property="og:description" content="Sparta Praha Avrupa Ligi'nde 31. sırada (4 puan): İlk 8 şansı %0, tur şansı %10. 2026/27 rakipleri, fikstür ve simülatör." />
   <meta property="og:image" content="https://www.stagesimulator.com/og/football.png" />
   <meta property="og:image:width" content="1200" />
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.stagesimulator.com/og/football.png" />
   
-  <meta name="twitter:title" content="Sparta Praha Avrupa Ligi Rakipleri: Fikstür ve Tur Şansı" />
+  <meta name="twitter:title" content="Sparta Praha Avrupa Ligi Rakipleri, Maçları ve Fikstürü" />
   <meta name="twitter:description" content="Sparta Praha Avrupa Ligi'nde 31. sırada (4 puan): İlk 8 şansı %0, tur şansı %10. 2026/27 rakipleri, fikstür ve simülatör." />
   
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -94,6 +94,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Sparta Praha'nın 8 rakibi: Ararat-Armenia, Lillestrøm, Olympiacos, Bournemouth, AZ Alkmaar, Salzburg, Crystal Palace, Rennes (4 iç saha, 4 deplasman)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sparta Praha'nın Avrupa Ligi'ndeki sıradaki maçı ne zaman?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sparta Praha'nın Avrupa Ligi'ndeki sıradaki maçı Crystal Palace - Sparta Praha: 21 Ocak Perşembe, saat 23.00 (TSİ, deplasman, 7. hafta). Kalan 2 maçı: 21 Ocak Crystal Palace (deplasman); 28 Ocak Rennes (iç saha)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sparta Praha Avrupa Ligi puan durumunda kaçıncı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sparta Praha Avrupa Ligi lig aşaması puan durumunda 31. sırada: 6 maçta 1 galibiyet, 1 beraberlik, 4 mağlubiyet, 8 attığı ve 11 yediği gol, 4 puan. Oynadığı 6 maçta 1 galibiyet, 1 beraberlik, 4 mağlubiyet: Ararat-Armenia 4-1 (G), Lillestrøm 1-1 (B), Olympiacos 0-1 (M), Bournemouth 1-3 (M), AZ Alkmaar 2-4 (M), Salzburg 0-1 (M)."
           }
         },
         {
@@ -539,6 +555,16 @@ a { color: inherit; text-decoration: none; }
 .pl-opp-name:hover {
   color: var(--pl-accent);
 }
+.pl-opp-text { display: flex; flex-direction: column; min-width: 0; }
+.pl-kick { font-size: 10.5px; font-weight: 600; color: var(--pl-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-schedule { background: var(--pl-card-bg); border: 1px solid var(--pl-border); border-radius: var(--pl-radius-lg); padding: 12px 14px; box-shadow: var(--pl-shadow-sm); }
+.pl-schedule p { font-size: 13px; line-height: 1.55; color: var(--pl-ink); margin: 0 0 8px; }
+.pl-schedule p:last-child { margin-bottom: 0; }
+.pl-schedule .pl-next { font-size: 14px; }
+.pl-table-row { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.pl-table-row th, .pl-table-row td { text-align: center; padding: 5px 3px; border-bottom: 1px solid var(--pl-border); }
+.pl-table-row th { font-size: 9.5px; color: var(--pl-muted); text-transform: uppercase; letter-spacing: .05em; }
+.pl-table-row td:first-child, .pl-table-row th:first-child { text-align: left; }
 
 .pl-diff-badge {
   font-size: 10px;
@@ -797,7 +823,19 @@ a { color: inherit; text-decoration: none; }
         </a>
       </section>
 
-      <h2 class="pl-section-title">📅 Sparta Praha Avrupa Ligi Rakipleri ve Fikstürü (8 Maç)</h2>
+      <h2 class="pl-section-title">🗓️ Sparta Praha Sıradaki Maç, Kalan Maçlar ve Puan Durumu</h2>
+      <div class="pl-schedule">
+        <p class="pl-next">Sparta Praha'nın Avrupa Ligi'ndeki sıradaki maçı <strong>Crystal Palace - Sparta Praha</strong>: 21 Ocak Perşembe, saat 23.00 (TSİ, deplasman, 7. hafta).</p>
+        <p>Kalan 2 maçı: 21 Ocak Crystal Palace (deplasman); 28 Ocak Rennes (iç saha).</p>
+        <p>Oynadığı 6 maçta 1 galibiyet, 1 beraberlik, 4 mağlubiyet: Ararat-Armenia 4-1 (G), Lillestrøm 1-1 (B), Olympiacos 0-1 (M), Bournemouth 1-3 (M), AZ Alkmaar 2-4 (M), Salzburg 0-1 (M).</p>
+        <table class="pl-table-row">
+          <thead><tr><th>Avrupa Ligi puan durumu</th><th>Sıra</th><th>O</th><th>G</th><th>B</th><th>M</th><th>Av.</th><th>P</th></tr></thead>
+          <tbody><tr><td>Sparta Praha</td><td>31.</td><td>6</td><td>1</td><td>1</td><td>4</td><td>-3</td><td><strong>4</strong></td></tr></tbody>
+        </table>
+        <p><a href="/fixtures/europa-league/#puan-durumu" style="color: var(--pl-accent); font-weight: 600;">Avrupa Ligi puan durumunun tamamı →</a></p>
+      </div>
+
+      <h2 class="pl-section-title">📅 Sparta Praha Avrupa Ligi Maçları ve Fikstürü (8 Maç)</h2>
 
       <div class="pl-match-list">
         
@@ -807,7 +845,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/uefa_2610304.png" alt="Ararat-Armenia" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/ararat-armenia/" class="pl-opp-name" title="Ararat-Armenia Fikstürü">Ararat-Armenia</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/ararat-armenia/" class="pl-opp-name" title="Ararat-Armenia Fikstürü">Ararat-Armenia</a>
+                <span class="pl-kick">16 Eylül · 19.45</span>
+              </span>
             </div>
           </div>
           <div>
@@ -821,7 +862,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1032.png" alt="Lillestrøm" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/lillestrom/" class="pl-opp-name" title="Lillestrøm Fikstürü">Lillestrøm</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/lillestrom/" class="pl-opp-name" title="Lillestrøm Fikstürü">Lillestrøm</a>
+                <span class="pl-kick">15 Ekim · 19.45</span>
+              </span>
             </div>
           </div>
           <div>
@@ -835,7 +879,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1021.png" alt="Olympiacos" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/olympiacos/" class="pl-opp-name" title="Olympiacos Fikstürü">Olympiacos</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/olympiacos/" class="pl-opp-name" title="Olympiacos Fikstürü">Olympiacos</a>
+                <span class="pl-kick">22 Ekim · 22.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -849,7 +896,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1002.png" alt="Bournemouth" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/bournemouth/" class="pl-opp-name" title="Bournemouth Fikstürü">Bournemouth</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/bournemouth/" class="pl-opp-name" title="Bournemouth Fikstürü">Bournemouth</a>
+                <span class="pl-kick">5 Kasım · 20.45</span>
+              </span>
             </div>
           </div>
           <div>
@@ -863,7 +913,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1012.png" alt="AZ Alkmaar" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/az-alkmaar/" class="pl-opp-name" title="AZ Alkmaar Fikstürü">AZ Alkmaar</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/az-alkmaar/" class="pl-opp-name" title="AZ Alkmaar Fikstürü">AZ Alkmaar</a>
+                <span class="pl-kick">26 Kasım · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -877,7 +930,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1035.png" alt="Salzburg" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/salzburg/" class="pl-opp-name" title="Salzburg Fikstürü">Salzburg</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/salzburg/" class="pl-opp-name" title="Salzburg Fikstürü">Salzburg</a>
+                <span class="pl-kick">10 Aralık · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -891,7 +947,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_1001.png" alt="Crystal Palace" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/crystal-palace/" class="pl-opp-name" title="Crystal Palace Fikstürü">Crystal Palace</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/crystal-palace/" class="pl-opp-name" title="Crystal Palace Fikstürü">Crystal Palace</a>
+                <span class="pl-kick">21 Ocak · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -905,7 +964,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/uefa_55031.png" alt="Rennes" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/el/rennes/" class="pl-opp-name" title="Rennes Fikstürü">Rennes</a>
+              <span class="pl-opp-text">
+                <a href="/teams/el/rennes/" class="pl-opp-name" title="Rennes Fikstürü">Rennes</a>
+                <span class="pl-kick">28 Ocak · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -925,6 +987,14 @@ a { color: inherit; text-decoration: none; }
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">Sparta Praha'nın UEFA Europa League 2026/27 lig aşamasındaki rakipleri kimler?</h3>
           <p class="pl-faq-a">Sparta Praha'nın 8 rakibi: <strong>Ararat-Armenia, Lillestrøm, Olympiacos, Bournemouth, AZ Alkmaar, Salzburg, Crystal Palace, Rennes</strong> (4 iç saha, 4 deplasman).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Sparta Praha'nın Avrupa Ligi'ndeki sıradaki maçı ne zaman?</h3>
+          <p class="pl-faq-a">Sparta Praha'nın Avrupa Ligi'ndeki sıradaki maçı <strong>Crystal Palace - Sparta Praha</strong>: 21 Ocak Perşembe, saat 23.00 (TSİ, deplasman, 7. hafta). Kalan 2 maçı: 21 Ocak Crystal Palace (deplasman); 28 Ocak Rennes (iç saha).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Sparta Praha Avrupa Ligi puan durumunda kaçıncı?</h3>
+          <p class="pl-faq-a">Sparta Praha Avrupa Ligi lig aşaması puan durumunda 31. sırada: 6 maçta 1 galibiyet, 1 beraberlik, 4 mağlubiyet, 8 attığı ve 11 yediği gol, 4 puan. Oynadığı 6 maçta 1 galibiyet, 1 beraberlik, 4 mağlubiyet: Ararat-Armenia 4-1 (G), Lillestrøm 1-1 (B), Olympiacos 0-1 (M), Bournemouth 1-3 (M), AZ Alkmaar 2-4 (M), Salzburg 0-1 (M).</p>
         </div>
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">Sparta Praha ilk 8 veya play-off için kaç puana ihtiyaç duyar?</h3>

@@ -87,7 +87,7 @@
           "name": "How many points are needed for the top 8 in the Champions League?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In the UEFA Champions League league phase (8 matches, at most 24 points) 16 points are enough for the top 8 and 11 points for the play-off places (9-24) 90% of the time. 15 points give about an even chance of the top 8, 10 of the top 24. Source: 4,000 simulated league phases of the PredictLeague model, played matches included (2026-12-10)."
+            "text": "In the UEFA Champions League league phase (8 matches, at most 24 points) 16 points are enough for the top 8 and 11 points for the play-off places (9-24) 90% of the time. 15 points give about an even chance of the top 8, 10 of the top 24. Source: 4,000 simulated league phases of the PredictLeague model, played matches included (2026-12-11)."
           }
         }
       ]
@@ -508,6 +508,16 @@ a { color: inherit; text-decoration: none; }
 .pl-opp-name:hover {
   color: var(--pl-accent);
 }
+.pl-opp-text { display: flex; flex-direction: column; min-width: 0; }
+.pl-kick { font-size: 10.5px; font-weight: 600; color: var(--pl-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-schedule { background: var(--pl-card-bg); border: 1px solid var(--pl-border); border-radius: var(--pl-radius-lg); padding: 12px 14px; box-shadow: var(--pl-shadow-sm); }
+.pl-schedule p { font-size: 13px; line-height: 1.55; color: var(--pl-ink); margin: 0 0 8px; }
+.pl-schedule p:last-child { margin-bottom: 0; }
+.pl-schedule .pl-next { font-size: 14px; }
+.pl-table-row { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.pl-table-row th, .pl-table-row td { text-align: center; padding: 5px 3px; border-bottom: 1px solid var(--pl-border); }
+.pl-table-row th { font-size: 9.5px; color: var(--pl-muted); text-transform: uppercase; letter-spacing: .05em; }
+.pl-table-row td:first-child, .pl-table-row th:first-child { text-align: left; }
 
 .pl-diff-badge {
   font-size: 10px;
@@ -728,7 +738,7 @@ a { color: inherit; text-decoration: none; }
           </tbody>
         </table>
       </div>
-      <p class="pl-table-note"><span class="pl-key z-top8"></span>1-8 round of 16 · <span class="pl-key z-po"></span>9-24 play-off · <span class="pl-key z-out"></span>25-36 out. The 108 matches played keep their real score; the rest were simulated 4,000 times (2026-12-10) with the simulator's model: Poisson goals driven by team ratings. Ties are broken with UEFA's criteria; the team rating stands in for the last ones.</p>
+      <p class="pl-table-note"><span class="pl-key z-top8"></span>1-8 round of 16 · <span class="pl-key z-po"></span>9-24 play-off · <span class="pl-key z-out"></span>25-36 out. The 108 matches played keep their real score; the rest were simulated 4,000 times (2026-12-11) with the simulator's model: Poisson goals driven by team ratings. Ties are broken with UEFA's criteria; the team rating stands in for the last ones.</p>
 
       <h2 class="pl-section-title">📅 Champions League Fixtures & Results</h2>
       <section>
@@ -2364,7 +2374,7 @@ a { color: inherit; text-decoration: none; }
         </div>
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">How many points are needed for the top 8 in the Champions League?</h3>
-          <p class="pl-faq-a">In the UEFA Champions League league phase (8 matches, at most 24 points) 16 points are enough for the top 8 and 11 points for the play-off places (9-24) 90% of the time. 15 points give about an even chance of the top 8, 10 of the top 24. Source: 4,000 simulated league phases of the PredictLeague model, played matches included (2026-12-10).</p>
+          <p class="pl-faq-a">In the UEFA Champions League league phase (8 matches, at most 24 points) 16 points are enough for the top 8 and 11 points for the play-off places (9-24) 90% of the time. 15 points give about an even chance of the top 8, 10 of the top 24. Source: 4,000 simulated league phases of the PredictLeague model, played matches included (2026-12-11).</p>
         </div>
       </div>
     </div>

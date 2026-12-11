@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>Champions League Tabelle 2026/27, Spielplan & Simulator</title>
-  <meta name="description" content="Champions League 2026/27 Tabelle (Real Madrid führt mit 18 Pkt.), Spielplan &amp; Monte-Carlo-Simulator. Top 8 ab 16 Punkten." />
+  <title>Champions League Tabelle & Spielplan 2026/27 – mit Tabellenrechner</title>
+  <meta name="description" content="Aktuelle Champions-League-Tabelle: Real Madrid führt mit 18 Punkten. Alle Spieltage mit Anstoßzeiten, Prognose für alle 36 Teams und Tabellenrechner zum Selbsttippen." />
   <link rel="canonical" href="https://www.stagesimulator.com/de/fixtures/champions-league/" />
   <link rel="alternate" hreflang="tr" href="https://www.stagesimulator.com/fixtures/champions-league/" />
   <link rel="alternate" hreflang="en" href="https://www.stagesimulator.com/en/fixtures/champions-league/" />
@@ -14,16 +14,16 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.stagesimulator.com/de/fixtures/champions-league/" />
-  <meta property="og:title" content="Champions League Tabelle 2026/27, Spielplan &amp; Simulator" />
-  <meta property="og:description" content="Champions League 2026/27 Tabelle (Real Madrid führt mit 18 Pkt.), Spielplan &amp; Monte-Carlo-Simulator. Top 8 ab 16 Punkten." />
+  <meta property="og:title" content="Champions League Tabelle &amp; Spielplan 2026/27 – mit Tabellenrechner" />
+  <meta property="og:description" content="Aktuelle Champions-League-Tabelle: Real Madrid führt mit 18 Punkten. Alle Spieltage mit Anstoßzeiten, Prognose für alle 36 Teams und Tabellenrechner zum Selbsttippen." />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:image" content="https://www.stagesimulator.com/og/football.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.stagesimulator.com/og/football.png" />
-  <meta name="twitter:title" content="Champions League Tabelle 2026/27, Spielplan &amp; Simulator" />
-  <meta name="twitter:description" content="Champions League 2026/27 Tabelle (Real Madrid führt mit 18 Pkt.), Spielplan &amp; Monte-Carlo-Simulator. Top 8 ab 16 Punkten." />
+  <meta name="twitter:title" content="Champions League Tabelle &amp; Spielplan 2026/27 – mit Tabellenrechner" />
+  <meta name="twitter:description" content="Aktuelle Champions-League-Tabelle: Real Madrid führt mit 18 Punkten. Alle Spieltage mit Anstoßzeiten, Prognose für alle 36 Teams und Tabellenrechner zum Selbsttippen." />
 
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/css/fonts.css" />
@@ -68,18 +68,34 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Wer führt die Champions League-Tabelle an?",
+          "name": "Wer führt die Champions-League-Tabelle an?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nach 108 Spielen führt Real Madrid mit 18 Punkten. Top-8-Favoriten laut Modell: Real Madrid (100%), Barcelona (>99%), Paris Saint Germain (99%)."
+            "text": "Nach 108 Spielen führt Real Madrid mit 18 Punkten. Die besten Chancen auf die Top 8 hat laut unserer Prognose: Real Madrid (100%), Barcelona (>99%), Paris Saint Germain (99%)."
           }
         },
         {
           "@type": "Question",
-          "name": "Wie viele Punkte braucht man für die Top 8 in der Champions League?",
+          "name": "Wann ist der nächste Champions-League-Spieltag?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In der Ligaphase der Champions League (8 Spiele, max. 24 Punkte) reichen 16 Punkte zu 90 % für die Top 8 und 11 Punkte für die Play-offs (Plätze 9–24). Quelle: 4.000 Monte-Carlo-Simulationen inkl. gespielter Partien (2026-12-10)."
+            "text": "Der 7. Spieltag beginnt am Dienstag, 19. Januar um 18:45 Uhr und endet am Mittwoch, 20. Januar. Auf dem Programm: Galatasaray – Feyenoord, Bodø/Glimt – Atletico Madrid, AEK Athens – Roma, Inter – Liverpool, Lille – Slovan Bratislava, Aston Villa – Borussia Dortmund und weitere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie viele Punkte braucht man in der Champions League fürs Achtelfinale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In der Ligaphase der Champions League (8 Spiele, max. 24 Punkte) reichen 16 Punkte zu 90 % für die Top 8 und 11 Punkte für die Play-offs (Plätze 9–24). Quelle: 4.000 Monte-Carlo-Simulationen inkl. gespielter Partien (2026-12-11)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie funktioniert der Tabellenrechner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Du trägst für die offenen Spiele deines Teams eigene Ergebnisse ein; alle übrigen Partien spielt der Rechner tausendfach durch (Poisson-Modell auf Basis der Teamstärke). Heraus kommen der wahrscheinliche Endplatz und die Chancen auf Top 8 und Play-offs."
           }
         }
       ]
@@ -500,6 +516,16 @@ a { color: inherit; text-decoration: none; }
 .pl-opp-name:hover {
   color: var(--pl-accent);
 }
+.pl-opp-text { display: flex; flex-direction: column; min-width: 0; }
+.pl-kick { font-size: 10.5px; font-weight: 600; color: var(--pl-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-schedule { background: var(--pl-card-bg); border: 1px solid var(--pl-border); border-radius: var(--pl-radius-lg); padding: 12px 14px; box-shadow: var(--pl-shadow-sm); }
+.pl-schedule p { font-size: 13px; line-height: 1.55; color: var(--pl-ink); margin: 0 0 8px; }
+.pl-schedule p:last-child { margin-bottom: 0; }
+.pl-schedule .pl-next { font-size: 14px; }
+.pl-table-row { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.pl-table-row th, .pl-table-row td { text-align: center; padding: 5px 3px; border-bottom: 1px solid var(--pl-border); }
+.pl-table-row th { font-size: 9.5px; color: var(--pl-muted); text-transform: uppercase; letter-spacing: .05em; }
+.pl-table-row td:first-child, .pl-table-row th:first-child { text-align: left; }
 
 .pl-diff-badge {
   font-size: 10px;
@@ -705,9 +731,9 @@ a { color: inherit; text-decoration: none; }
     <div class="pl-main">
       <nav class="pl-breadcrumb" aria-label="Breadcrumb"><a href="/simulators/">StageSimulator</a> <span>/</span> <a href="/?lang=de">Fußball</a> <span>/</span> <span aria-current="page">Champions League</span></nav>
       <section class="pl-hero-card">
-        <h1 style="font-size: 16px; font-weight: 800; color: var(--pl-ink);">Champions League Tabelle, Spielplan & Simulator 2026/27</h1>
-        <p style="font-size: 12.5px; color: var(--pl-muted);">Aktuelle UEFA Champions League Ligaphasen-Tabelle, Weiterkommen-Chancen aller 36 Teams und kompletter Spielplan.</p>
-        <a href="https://www.stagesimulator.com/?comp=cl&lang=de" class="pl-large-cta">⚡ UCL Monte-Carlo-Simulator öffnen</a>
+        <h1 style="font-size: 16px; font-weight: 800; color: var(--pl-ink);">Champions League 2026/27: Tabelle, Spielplan und Tabellenrechner</h1>
+        <p style="font-size: 12.5px; color: var(--pl-muted);">Die Ligaphase der Champions League hat eine gemeinsame Tabelle mit 36 Teams: Platz 1 bis 8 zieht direkt ins Achtelfinale ein, Platz 9 bis 24 spielt die K.-o.-Play-offs, ab Platz 25 ist Schluss. Bisher sind 108 Spiele gespielt; alle Anstoßzeiten unten in deutscher Zeit.</p>
+        <a href="https://www.stagesimulator.com/?comp=cl&lang=de" class="pl-large-cta">⚡ Tabellenrechner öffnen: Spiele selbst tippen</a>
       </section>
 
       <h2 class="pl-section-title" id="tabelle">📊 Champions League Tabelle</h2>
@@ -720,13 +746,13 @@ a { color: inherit; text-decoration: none; }
           </tbody>
         </table>
       </div>
-      <p class="pl-table-note"><span class="pl-key z-top8"></span>1-8 Achtelfinale · <span class="pl-key z-po"></span>9-24 Play-offs · <span class="pl-key z-out"></span>25-36 ausgeschieden. Die 108 gespielten Partien behalten ihr echtes Ergebnis; die restlichen Spiele wurden 4.000-mal (2026-12-10) mit dem Poisson-Modell simuliert. Bei Punktgleichheit gelten die UEFA-Kriterien; als letztes Kriterium dient die Teamstärke.</p>
+      <p class="pl-table-note"><span class="pl-key z-top8"></span>1-8 Achtelfinale · <span class="pl-key z-po"></span>9-24 Play-offs · <span class="pl-key z-out"></span>25-36 ausgeschieden. Die 108 gespielten Partien behalten ihr echtes Ergebnis; die restlichen Spiele wurden 4.000-mal (2026-12-11) mit dem Poisson-Modell simuliert. Bei Punktgleichheit gelten die UEFA-Kriterien; als letztes Kriterium dient die Teamstärke.</p>
 
-      <h2 class="pl-section-title">📅 Champions League Spielplan & Ergebnisse</h2>
+      <h2 class="pl-section-title">📅 Champions-League-Spielplan: alle Spieltage und Ergebnisse</h2>
       <section>
         
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 1</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 1 · Dienstag, 8. September – Donnerstag, 10. September</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -928,7 +954,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 2</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 2 · Dienstag, 13. Oktober – Mittwoch, 14. Oktober</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -1130,7 +1156,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 3</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 3 · Dienstag, 20. Oktober – Mittwoch, 21. Oktober</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -1332,7 +1358,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 4</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 4 · Dienstag, 3. November – Mittwoch, 4. November</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -1534,7 +1560,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 5</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 5 · Dienstag, 24. November – Mittwoch, 25. November</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -1736,7 +1762,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 6</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 6 · Dienstag, 8. Dezember – Mittwoch, 9. Dezember</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -1938,7 +1964,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 7</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 7 · Dienstag, 19. Januar – Mittwoch, 20. Januar</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -2140,7 +2166,7 @@ a { color: inherit; text-decoration: none; }
             </div></div>
         </div>
         <div style="margin-bottom: 16px;">
-          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 8</h3>
+          <h3 class="pl-section-title" style="margin-bottom: 6px;">📅 Spieltag 8 · Mittwoch, 27. Januar</h3>
           <div class="pl-match-list">
             <div class="pl-match-card" style="padding: 8px 12px;">
               <div style="display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: 1; min-width: 0;">
@@ -2347,12 +2373,20 @@ a { color: inherit; text-decoration: none; }
       <div class="pl-faq-box">
         
         <div class="pl-faq-unit">
-          <h3 class="pl-faq-q">Wer führt die Champions League-Tabelle an?</h3>
-          <p class="pl-faq-a">Nach 108 Spielen führt Real Madrid mit 18 Punkten. Top-8-Favoriten laut Modell: Real Madrid (100%), Barcelona (&gt;99%), Paris Saint Germain (99%).</p>
+          <h3 class="pl-faq-q">Wer führt die Champions-League-Tabelle an?</h3>
+          <p class="pl-faq-a">Nach 108 Spielen führt Real Madrid mit 18 Punkten. Die besten Chancen auf die Top 8 hat laut unserer Prognose: Real Madrid (100%), Barcelona (&gt;99%), Paris Saint Germain (99%).</p>
         </div>
         <div class="pl-faq-unit">
-          <h3 class="pl-faq-q">Wie viele Punkte braucht man für die Top 8 in der Champions League?</h3>
-          <p class="pl-faq-a">In der Ligaphase der Champions League (8 Spiele, max. 24 Punkte) reichen 16 Punkte zu 90 % für die Top 8 und 11 Punkte für die Play-offs (Plätze 9–24). Quelle: 4.000 Monte-Carlo-Simulationen inkl. gespielter Partien (2026-12-10).</p>
+          <h3 class="pl-faq-q">Wann ist der nächste Champions-League-Spieltag?</h3>
+          <p class="pl-faq-a">Der 7. Spieltag beginnt am Dienstag, 19. Januar um 18:45 Uhr und endet am Mittwoch, 20. Januar. Auf dem Programm: Galatasaray – Feyenoord, Bodø/Glimt – Atletico Madrid, AEK Athens – Roma, Inter – Liverpool, Lille – Slovan Bratislava, Aston Villa – Borussia Dortmund und weitere.</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Wie viele Punkte braucht man in der Champions League fürs Achtelfinale?</h3>
+          <p class="pl-faq-a">In der Ligaphase der Champions League (8 Spiele, max. 24 Punkte) reichen 16 Punkte zu 90 % für die Top 8 und 11 Punkte für die Play-offs (Plätze 9–24). Quelle: 4.000 Monte-Carlo-Simulationen inkl. gespielter Partien (2026-12-11).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Wie funktioniert der Tabellenrechner?</h3>
+          <p class="pl-faq-a">Du trägst für die offenen Spiele deines Teams eigene Ergebnisse ein; alle übrigen Partien spielt der Rechner tausendfach durch (Poisson-Modell auf Basis der Teamstärke). Heraus kommen der wahrscheinliche Endplatz und die Chancen auf Top 8 und Play-offs.</p>
         </div>
       </div>
     </div>

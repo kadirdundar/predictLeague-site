@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>AS Monaco Konferans Ligi Rakipleri: Fikstür ve Tur Şansı</title>
+  <title>AS Monaco Konferans Ligi Rakipleri, Maçları ve Fikstürü</title>
   <meta name="description" content="AS Monaco Konferans Ligi'nde 1. sırada (13 puan): İlk 8 şansı %100, tur şansı %100. 2026/27 rakipleri, fikstür ve simülatör." />
   <meta name="keywords" content="AS Monaco fikstürü, AS Monaco UECL maçları, AS Monaco rakipleri, AS Monaco puan durumu, UEFA Conference League simülatörü, puan durumu hesaplama" />
   <link rel="canonical" href="https://www.stagesimulator.com/teams/ecl/as-monaco/" />
@@ -16,7 +16,7 @@
   
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.stagesimulator.com/teams/ecl/as-monaco/" />
-  <meta property="og:title" content="AS Monaco Konferans Ligi Rakipleri: Fikstür ve Tur Şansı" />
+  <meta property="og:title" content="AS Monaco Konferans Ligi Rakipleri, Maçları ve Fikstürü" />
   <meta property="og:description" content="AS Monaco Konferans Ligi'nde 1. sırada (13 puan): İlk 8 şansı %100, tur şansı %100. 2026/27 rakipleri, fikstür ve simülatör." />
   <meta property="og:image" content="https://www.stagesimulator.com/og/football.png" />
   <meta property="og:image:width" content="1200" />
@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.stagesimulator.com/og/football.png" />
   
-  <meta name="twitter:title" content="AS Monaco Konferans Ligi Rakipleri: Fikstür ve Tur Şansı" />
+  <meta name="twitter:title" content="AS Monaco Konferans Ligi Rakipleri, Maçları ve Fikstürü" />
   <meta name="twitter:description" content="AS Monaco Konferans Ligi'nde 1. sırada (13 puan): İlk 8 şansı %100, tur şansı %100. 2026/27 rakipleri, fikstür ve simülatör." />
   
   <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -94,6 +94,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "AS Monaco'nun 6 rakibi: CSKA Sofia, SC Freiburg, Nordsjælland, Hearts, Brighton, Lincoln Red Imps (3 iç saha, 3 deplasman)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AS Monaco'nun Konferans Ligi'ndeki sıradaki maçı ne zaman?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AS Monaco'nun Konferans Ligi'ndeki sıradaki maçı AS Monaco - Lincoln Red Imps: 17 Aralık Perşembe, saat 23.00 (TSİ, iç saha, 6. hafta). Kalan 1 maçı: 17 Aralık Lincoln Red Imps (iç saha)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AS Monaco Konferans Ligi puan durumunda kaçıncı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AS Monaco Konferans Ligi lig aşaması puan durumunda 1. sırada: 5 maçta 4 galibiyet, 1 beraberlik, 0 mağlubiyet, 12 attığı ve 5 yediği gol, 13 puan. Oynadığı 5 maçta 4 galibiyet, 1 beraberlik, 0 mağlubiyet: CSKA Sofia 2-1 (G), SC Freiburg 3-0 (G), Nordsjælland 2-0 (G), Hearts 3-2 (G), Brighton 2-2 (B)."
           }
         },
         {
@@ -539,6 +555,16 @@ a { color: inherit; text-decoration: none; }
 .pl-opp-name:hover {
   color: var(--pl-accent);
 }
+.pl-opp-text { display: flex; flex-direction: column; min-width: 0; }
+.pl-kick { font-size: 10.5px; font-weight: 600; color: var(--pl-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-schedule { background: var(--pl-card-bg); border: 1px solid var(--pl-border); border-radius: var(--pl-radius-lg); padding: 12px 14px; box-shadow: var(--pl-shadow-sm); }
+.pl-schedule p { font-size: 13px; line-height: 1.55; color: var(--pl-ink); margin: 0 0 8px; }
+.pl-schedule p:last-child { margin-bottom: 0; }
+.pl-schedule .pl-next { font-size: 14px; }
+.pl-table-row { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
+.pl-table-row th, .pl-table-row td { text-align: center; padding: 5px 3px; border-bottom: 1px solid var(--pl-border); }
+.pl-table-row th { font-size: 9.5px; color: var(--pl-muted); text-transform: uppercase; letter-spacing: .05em; }
+.pl-table-row td:first-child, .pl-table-row th:first-child { text-align: left; }
 
 .pl-diff-badge {
   font-size: 10px;
@@ -797,7 +823,19 @@ a { color: inherit; text-decoration: none; }
         </a>
       </section>
 
-      <h2 class="pl-section-title">📅 AS Monaco Konferans Ligi Rakipleri ve Fikstürü (6 Maç)</h2>
+      <h2 class="pl-section-title">🗓️ AS Monaco Sıradaki Maç, Kalan Maçlar ve Puan Durumu</h2>
+      <div class="pl-schedule">
+        <p class="pl-next">AS Monaco'nun Konferans Ligi'ndeki sıradaki maçı <strong>AS Monaco - Lincoln Red Imps</strong>: 17 Aralık Perşembe, saat 23.00 (TSİ, iç saha, 6. hafta).</p>
+        <p>Kalan 1 maçı: 17 Aralık Lincoln Red Imps (iç saha).</p>
+        <p>Oynadığı 5 maçta 4 galibiyet, 1 beraberlik, 0 mağlubiyet: CSKA Sofia 2-1 (G), SC Freiburg 3-0 (G), Nordsjælland 2-0 (G), Hearts 3-2 (G), Brighton 2-2 (B).</p>
+        <table class="pl-table-row">
+          <thead><tr><th>Konferans Ligi puan durumu</th><th>Sıra</th><th>O</th><th>G</th><th>B</th><th>M</th><th>Av.</th><th>P</th></tr></thead>
+          <tbody><tr><td>AS Monaco</td><td>1.</td><td>5</td><td>4</td><td>1</td><td>0</td><td>+7</td><td><strong>13</strong></td></tr></tbody>
+        </table>
+        <p><a href="/fixtures/conference-league/#puan-durumu" style="color: var(--pl-accent); font-weight: 600;">Konferans Ligi puan durumunun tamamı →</a></p>
+      </div>
+
+      <h2 class="pl-section-title">📅 AS Monaco Konferans Ligi Maçları ve Fikstürü (6 Maç)</h2>
 
       <div class="pl-match-list">
         
@@ -807,7 +845,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/uefa_2608297.png" alt="CSKA Sofia" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/cska-sofia/" class="pl-opp-name" title="CSKA Sofia Fikstürü">CSKA Sofia</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/cska-sofia/" class="pl-opp-name" title="CSKA Sofia Fikstürü">CSKA Sofia</a>
+                <span class="pl-kick">15 Ekim · 19.45</span>
+              </span>
             </div>
           </div>
           <div>
@@ -821,7 +862,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_160.png" alt="SC Freiburg" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/sc-freiburg/" class="pl-opp-name" title="SC Freiburg Fikstürü">SC Freiburg</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/sc-freiburg/" class="pl-opp-name" title="SC Freiburg Fikstürü">SC Freiburg</a>
+                <span class="pl-kick">22 Ekim · 22.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -835,7 +879,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_398.png" alt="Nordsjælland" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/nordsjlland/" class="pl-opp-name" title="Nordsjælland Fikstürü">Nordsjælland</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/nordsjlland/" class="pl-opp-name" title="Nordsjælland Fikstürü">Nordsjælland</a>
+                <span class="pl-kick">5 Kasım · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -849,7 +896,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_254.png" alt="Hearts" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/hearts/" class="pl-opp-name" title="Hearts Fikstürü">Hearts</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/hearts/" class="pl-opp-name" title="Hearts Fikstürü">Hearts</a>
+                <span class="pl-kick">26 Kasım · 20.45</span>
+              </span>
             </div>
           </div>
           <div>
@@ -863,7 +913,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag away">Deplasman</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/team_51.png" alt="Brighton" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/brighton/" class="pl-opp-name" title="Brighton Fikstürü">Brighton</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/brighton/" class="pl-opp-name" title="Brighton Fikstürü">Brighton</a>
+                <span class="pl-kick">10 Aralık · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -877,7 +930,10 @@ a { color: inherit; text-decoration: none; }
             <span class="pl-venue-tag home">İç Saha</span>
             <div class="pl-opp-info">
               <img class="pl-opp-crest" src="/images/logos/uefa_2605572.png" alt="Lincoln Red Imps" loading="lazy" width="22" height="22" onerror="this.src='/favicon.png';" />
-              <a href="/teams/ecl/lincoln-red-imps/" class="pl-opp-name" title="Lincoln Red Imps Fikstürü">Lincoln Red Imps</a>
+              <span class="pl-opp-text">
+                <a href="/teams/ecl/lincoln-red-imps/" class="pl-opp-name" title="Lincoln Red Imps Fikstürü">Lincoln Red Imps</a>
+                <span class="pl-kick">17 Aralık · 23.00</span>
+              </span>
             </div>
           </div>
           <div>
@@ -897,6 +953,14 @@ a { color: inherit; text-decoration: none; }
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">AS Monaco'nun UEFA Conference League 2026/27 lig aşamasındaki rakipleri kimler?</h3>
           <p class="pl-faq-a">AS Monaco'nun 6 rakibi: <strong>CSKA Sofia, SC Freiburg, Nordsjælland, Hearts, Brighton, Lincoln Red Imps</strong> (3 iç saha, 3 deplasman).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">AS Monaco'nun Konferans Ligi'ndeki sıradaki maçı ne zaman?</h3>
+          <p class="pl-faq-a">AS Monaco'nun Konferans Ligi'ndeki sıradaki maçı <strong>AS Monaco - Lincoln Red Imps</strong>: 17 Aralık Perşembe, saat 23.00 (TSİ, iç saha, 6. hafta). Kalan 1 maçı: 17 Aralık Lincoln Red Imps (iç saha).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">AS Monaco Konferans Ligi puan durumunda kaçıncı?</h3>
+          <p class="pl-faq-a">AS Monaco Konferans Ligi lig aşaması puan durumunda 1. sırada: 5 maçta 4 galibiyet, 1 beraberlik, 0 mağlubiyet, 12 attığı ve 5 yediği gol, 13 puan. Oynadığı 5 maçta 4 galibiyet, 1 beraberlik, 0 mağlubiyet: CSKA Sofia 2-1 (G), SC Freiburg 3-0 (G), Nordsjælland 2-0 (G), Hearts 3-2 (G), Brighton 2-2 (B).</p>
         </div>
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">AS Monaco ilk 8 veya play-off için kaç puana ihtiyaç duyar?</h3>
