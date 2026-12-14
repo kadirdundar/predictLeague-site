@@ -1612,10 +1612,10 @@
    "timeValid": true,
    "homeTeamId": 20070,
    "awayTeamId": 1895,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888219,
