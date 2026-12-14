@@ -1568,10 +1568,10 @@
    "timeValid": true,
    "homeTeamId": 995,
    "awayTeamId": 996,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888224,
@@ -1579,10 +1579,10 @@
    "timeValid": true,
    "homeTeamId": 789,
    "awayTeamId": 7648,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888225,
@@ -1590,10 +1590,10 @@
    "timeValid": true,
    "homeTeamId": 7656,
    "awayTeamId": 7914,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888223,
@@ -1601,10 +1601,10 @@
    "timeValid": true,
    "homeTeamId": 436,
    "awayTeamId": 997,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888228,
