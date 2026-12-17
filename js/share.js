@@ -1,4 +1,10 @@
 window.predictLeagueShare = {
+    revealComparison: function () {
+        const controls = document.querySelector('.mz-modes');
+        controls?.querySelector('select')?.focus({ preventScroll: true });
+        controls?.scrollIntoView({ block: 'start' });
+    },
+
     // Canvas referansı
     cachedCanvas: null,
 
@@ -545,7 +551,7 @@ window.predictLeagueShare = {
     },
 
     // Money size card (1080 x 1350): the amount, a one-line comparison and the to-scale drawing
-    drawSizeCanvas: function (d) {
+    drawSizeCanvas: async function (d) {
         const W = 1080, H = 1350, M = 72;
         const canvas = document.createElement('canvas');
         canvas.width = W;
@@ -580,8 +586,22 @@ window.predictLeagueShare = {
         let y = 376;
         for (const line of this.wrapText(ctx, d.headline, W - 2 * M, 2)) { ctx.fillText(line, M, y); y += 66; }
 
-        this.drawMoneyScale(ctx, M, y + 10, W - 2 * M, 1000 - y, d.scaleSideM,
-            { side: d.scaleSide, person: d.personLabel, personHeight: d.personHeight });
+        const diagram = document.getElementById(d.diagram);
+        if (diagram) {
+            const picture = diagram.cloneNode(true);
+            picture.setAttribute('width', '1260');
+            const ratio = diagram.viewBox.baseVal.height / diagram.viewBox.baseVal.width;
+            picture.setAttribute('height', String(1260 * ratio));
+            const image = new Image();
+            image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(picture));
+            await image.decode();
+            const width = Math.min(W - 2 * M, (1000 - y) / ratio);
+            const height = width * ratio;
+            ctx.drawImage(image, (W - width) / 2, y + (1000 - y - height) / 2, width, height);
+        } else {
+            this.drawMoneyScale(ctx, M, y + 10, W - 2 * M, 1000 - y, d.scaleSideM,
+                { side: d.scaleSide, person: d.personLabel, personHeight: d.personHeight });
+        }
 
         ctx.textAlign = 'left'; // drawMoneyScale leaves the alignment centred
         ctx.fillStyle = muted;

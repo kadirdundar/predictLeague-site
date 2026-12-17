@@ -45,6 +45,29 @@
     gtag('event', name, params || {});
   };
 
+  // A static landing page can have several links to the same simulator.
+  var teamPage = location.pathname.match(/^\/teams\/(cl|el|ecl)\/([a-z0-9-]+)\/?$/);
+  var leaguePage = location.pathname.match(/^\/super-lig\/([a-z0-9-]+)\/?$/);
+  if (teamPage) {
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href]');
+      if (!link || link.pathname !== '/') return;
+      var params = new URLSearchParams(link.search);
+      if (params.get('comp') === teamPage[1] && params.get('team') === teamPage[2]) {
+        window.plTrack('simulator_click', { competition: teamPage[1], team_slug: teamPage[2] });
+      }
+    });
+  }
+  if (leaguePage) {
+    var recorded = false;
+    document.addEventListener('toggle', function (event) {
+      if (loaded && !recorded && event.target.matches('details.sl-points[open]')) {
+        recorded = true;
+        window.plTrack('points_table_open', { competition: 'super-lig', team_slug: leaguePage[1] });
+      }
+    }, true);
+  }
+
   function isTurkish() {
     var lang = new URLSearchParams(location.search).get('lang');
     if (lang) return lang === 'tr';

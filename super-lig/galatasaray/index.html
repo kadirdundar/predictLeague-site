@@ -32,7 +32,7 @@
       "name": "Galatasaray Şampiyon Olur mu? Şampiyonluk İhtimali %52 (2026/27)",
       "url": "https://www.stagesimulator.com/super-lig/galatasaray/",
       "inLanguage": "tr",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-17",
       "about": {
         "@type": "SportsTeam",
         "name": "Galatasaray",
@@ -77,6 +77,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Modele göre Galatasaray'ın Süper Lig şampiyonluk ihtimali %52, ilk 2'de bitirme ihtimali %79, Avrupa kupalarına (ilk 4) gitme ihtimali %97. Şu an 1. sırada, 38 puan (12G 2B 1M, averaj +18)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Galatasaray kaç puan alırsa şampiyon olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kalan 19 maçı da kazanırsa 95 puana ulaşır. Bu durumda şampiyonluğu garantiler. Rakiplerin bugünkü puan tavanını aşmak için 92 puan yeterli. Lig genelinde en az %90 başarı görülen eşikler şampiyonluk için 79 puan, ilk 4 için 66 puan, ligde kalmak için 34 puan."
           }
         },
         {
@@ -753,6 +761,16 @@ a { color: inherit; text-decoration: none; }
 .mp-list .mp-odds { font-size: 10.5px; color: var(--pl-muted); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-width: 420px) { .mp-scores { grid-template-columns: repeat(3, 1fr); } .mp-ctx { grid-template-columns: 1fr; } }
 
+.sl-points summary { cursor:pointer; color:var(--pl-accent); font-weight:600; padding:14px 0; }
+.sl-points .pl-standings-wrap { overflow:auto; max-height:55vh; }
+.sl-points thead { position:sticky; top:0; background:var(--pl-card-bg); }
+.sl-points th[scope=row] { font-size:12px; color:inherit; }
+@media (max-width:480px) {
+  .sl-points .mp-whatif :is(th,td):nth-child(n) { padding:8px 3px; text-align:center; }
+  .sl-points .mp-whatif thead th { font-size:10px; text-transform:none; }
+  .sl-dist { content-visibility:auto; contain-intrinsic-size:auto 270px; }
+}
+
 .sl-table td.pct, .sl-table th:nth-child(n+6) { color: var(--pl-muted); padding-right: 8px; }
 .sl-table td.hot { color: var(--pl-ink); font-weight: 800; }
 .sl-table tr.z-ch td.pos { border-left-color: var(--pl-top8); }
@@ -816,6 +834,7 @@ a { color: inherit; text-decoration: none; }
         <p class="mp-summary">Modele göre Galatasaray'ın Süper Lig şampiyonluk ihtimali %52, ilk 2'de bitirme ihtimali %79, Avrupa kupalarına (ilk 4) gitme ihtimali %97. Şu an 1. sırada, 38 puan (12G 2B 1M, averaj +18). Beklenen sezon sonu puanı 73.</p>
       </section>
 
+
       <h2 class="pl-section-title">🔀 Sıradaki Maç: Galatasaray – Alanyaspor</h2>
       <p class="mp-summary">19 Aralık 2026 Cumartesi, 19.00 (TSİ). Galatasaray – Alanyaspor: Galatasaray kazanır %70, beraberlik %18, Alanyaspor kazanır %12. En olası skor 2-0.</p>
       <div class="pl-standings-wrap">
@@ -825,6 +844,22 @@ a { color: inherit; text-decoration: none; }
           <tbody><tr class="now"><td>Şu an</td><td>%52</td><td>%97</td><td>%0</td></tr><tr><td>Kazanırsa</td><td>%56</td><td>%98</td><td>%0</td></tr><tr><td>Berabere kalırsa</td><td>%43</td><td>%95</td><td>%0</td></tr><tr><td>Kaybederse</td><td>%41</td><td>%95</td><td>%0</td></tr></tbody>
         </table>
       </div>
+
+      <h2 class="pl-section-title">Galatasaray kaç puan alırsa şampiyon olur?</h2>
+      <p class="mp-summary">Kalan 19 maçı da kazanırsa 95 puana ulaşır. Bu durumda şampiyonluğu garantiler. Rakiplerin bugünkü puan tavanını aşmak için 92 puan yeterli.</p>
+      <p class="mp-note">Lig genelinde en az %90 başarı görülen eşikler şampiyonluk için 79 puan, ilk 4 için 66 puan, ligde kalmak için 34 puan. Puan eşitliğinde sıralama kuralları belirleyici olur.</p>
+
+      <details class="sl-points">
+        <summary>Puan puan ihtimalleri gör</summary>
+        <div class="pl-standings-wrap">
+          <table class="pl-standings mp-whatif">
+            <caption>Galatasaray için en sık görülen sonuç 74 puan. Son sütun o puanla biten sezon sayısını gösterir.</caption>
+            <thead><tr><th scope="col">Puan</th><th scope="col">Şampiyon</th><th scope="col">İlk 4</th><th scope="col">Ligde kalır</th><th scope="col">Sezon</th></tr></thead>
+            <tbody><tr><th scope="row">60</th><td>%0</td><td>%31</td><td>%100</td><td>32</td></tr><tr><th scope="row">61</th><td>%0</td><td>%37</td><td>%100</td><td>71</td></tr><tr><th scope="row">62</th><td>%0</td><td>%52</td><td>%100</td><td>83</td></tr><tr><th scope="row">63</th><td>%0</td><td>%71</td><td>%100</td><td>150</td></tr><tr><th scope="row">64</th><td>%0</td><td>%78</td><td>%100</td><td>183</td></tr><tr><th scope="row">65</th><td>%0,4</td><td>%88</td><td>%100</td><td>243</td></tr><tr><th scope="row">66</th><td>%2</td><td>%94</td><td>%100</td><td>297</td></tr><tr><th scope="row">67</th><td>%4</td><td>%98</td><td>%100</td><td>369</td></tr><tr><th scope="row">68</th><td>%9</td><td>%99,8</td><td>%100</td><td>415</td></tr><tr><th scope="row">69</th><td>%13</td><td>%100</td><td>%100</td><td>532</td></tr><tr><th scope="row">70</th><td>%22</td><td>%99,8</td><td>%100</td><td>607</td></tr><tr><th scope="row">71</th><td>%35</td><td>%100</td><td>%100</td><td>683</td></tr><tr><th scope="row">72</th><td>%43</td><td>%100</td><td>%100</td><td>719</td></tr><tr><th scope="row">73</th><td>%53</td><td>%100</td><td>%100</td><td>734</td></tr><tr class="now"><th scope="row">74</th><td>%61</td><td>%100</td><td>%100</td><td>788</td></tr><tr><th scope="row">75</th><td>%70</td><td>%100</td><td>%100</td><td>690</td></tr><tr><th scope="row">76</th><td>%81</td><td>%100</td><td>%100</td><td>630</td></tr><tr><th scope="row">77</th><td>%86</td><td>%100</td><td>%100</td><td>559</td></tr><tr><th scope="row">78</th><td>%92</td><td>%100</td><td>%100</td><td>539</td></tr><tr><th scope="row">79</th><td>%95</td><td>%100</td><td>%100</td><td>415</td></tr><tr><th scope="row">80</th><td>%97</td><td>%100</td><td>%100</td><td>326</td></tr><tr><th scope="row">81</th><td>%98</td><td>%100</td><td>%100</td><td>282</td></tr><tr><th scope="row">82</th><td>%99,1</td><td>%100</td><td>%100</td><td>221</td></tr><tr><th scope="row">83</th><td>%100</td><td>%100</td><td>%100</td><td>147</td></tr><tr><th scope="row">84</th><td>%100</td><td>%100</td><td>%100</td><td>77</td></tr><tr><th scope="row">85</th><td>%100</td><td>%100</td><td>%100</td><td>63</td></tr><tr><th scope="row">86</th><td>%100</td><td>%100</td><td>%100</td><td>39</td></tr></tbody>
+          </table>
+        </div>
+        <p class="mp-note">En az 30 kez görülen puanlar listelenir. Örneklem değiştiği için oranlar dalgalanabilir. %100 yalnızca bu simülasyonlarda tüm denemelerin başarılı olduğunu gösterir.</p>
+      </details>
 
       <h2 class="pl-section-title">📈 Galatasaray Sezonu Kaçıncı Bitirir?</h2>
       <div class="pl-hero-card" style="gap: 6px;"><div class="sl-dist"><span class="r">1.</span><span class="b"><i class="ch" style="width: 100.0%"></i></span><span class="p">%52</span><span class="r">2.</span><span class="b"><i class="eu" style="width: 51.5%"></i></span><span class="p">%27</span><span class="r">3.</span><span class="b"><i class="eu" style="width: 24.1%"></i></span><span class="p">%13</span><span class="r">4.</span><span class="b"><i class="eu" style="width: 10.3%"></i></span><span class="p">%5</span><span class="r">5.</span><span class="b"><i class="" style="width: 4.3%"></i></span><span class="p">%2</span><span class="r">6.</span><span class="b"><i class="" style="width: 1.2%"></i></span><span class="p">%0,6</span><span class="r">7.</span><span class="b"><i class="" style="width: 1.0%"></i></span><span class="p">%0,2</span><span class="r">8.</span><span class="b"><i class="" style="width: 1.0%"></i></span><span class="p">&lt;%0,1</span><span class="r">9.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">10.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">11.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">12.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">13.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">14.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">15.</span><span class="b"><i class="" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">16.</span><span class="b"><i class="rel" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">17.</span><span class="b"><i class="rel" style="width: 0.0%"></i></span><span class="p">–</span><span class="r">18.</span><span class="b"><i class="rel" style="width: 0.0%"></i></span><span class="p">–</span></div></div>
@@ -1050,6 +1085,10 @@ a { color: inherit; text-decoration: none; }
           <p class="pl-faq-a">Modele göre Galatasaray'ın Süper Lig şampiyonluk ihtimali %52, ilk 2'de bitirme ihtimali %79, Avrupa kupalarına (ilk 4) gitme ihtimali %97. Şu an 1. sırada, 38 puan (12G 2B 1M, averaj +18).</p>
         </div>
         <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Galatasaray kaç puan alırsa şampiyon olur?</h3>
+          <p class="pl-faq-a">Kalan 19 maçı da kazanırsa 95 puana ulaşır. Bu durumda şampiyonluğu garantiler. Rakiplerin bugünkü puan tavanını aşmak için 92 puan yeterli. Lig genelinde en az %90 başarı görülen eşikler şampiyonluk için 79 puan, ilk 4 için 66 puan, ligde kalmak için 34 puan.</p>
+        </div>
+        <div class="pl-faq-unit">
           <h3 class="pl-faq-q">Galatasaray Alanyaspor maçını kazanırsa ne olur?</h3>
           <p class="pl-faq-a">Şampiyonluk ihtimali şu an %52; kazanırsa %56, berabere kalırsa %43, kaybederse %41.</p>
         </div>
@@ -1062,7 +1101,7 @@ a { color: inherit; text-decoration: none; }
           <p class="pl-faq-a">Galatasaray sezonun kalan 19 maçında Alanyaspor (iç saha), Gaziantep FK (deplasman), Çorum FK (deplasman), Erzurumspor (iç saha), Göztepe (deplasman), Başakşehir (iç saha) ve diğer rakiplerle karşılaşacak.</p>
         </div>
       </div>
-      <p class="mp-note">Takım güçleri bu sezonun 135 maçından (gol atma ve yeme hızları, iç saha avantajı) çıkarılır; kalan 171 maç 10.000 kez simüle edilir. Erken sezonda tek tek sonuçlar fazla ağırlık almasın diye her takımın gücü lig ortalamasına doğru çekilir. Bahis tavsiyesi değildir; modelin kendi ihtimalleridir (2026-12-14, kaynak: ESPN maç verisi). <a href="/super-lig/" style="color: var(--pl-accent); font-weight: 600;">Tüm takımların ihtimalleri →</a></p>
+      <p class="mp-note">Takım güçleri bu sezonun 135 maçından (gol atma ve yeme hızları, iç saha avantajı) çıkarılır; kalan 171 maç 10.000 kez simüle edilir. Erken sezonda tek tek sonuçlar fazla ağırlık almasın diye her takımın gücü lig ortalamasına doğru çekilir. Bahis tavsiyesi değildir; modelin kendi ihtimalleridir (2026-12-17, kaynak: ESPN maç verisi). <a href="/super-lig/" style="color: var(--pl-accent); font-weight: 600;">Tüm takımların ihtimalleri →</a></p>
 
       <h2 class="pl-section-title">⚽ Diğer Süper Lig Takımları</h2>
       <div class="pl-chips-grid"><a href="/super-lig/alanyaspor/" class="pl-mini-chip"><img src="/images/super-lig/9078.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Alanyaspor</span></a><a href="/super-lig/amedspor/" class="pl-mini-chip"><img src="/images/super-lig/132335.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Amedspor</span></a><a href="/super-lig/basaksehir/" class="pl-mini-chip"><img src="/images/super-lig/7914.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Başakşehir</span></a><a href="/super-lig/besiktas/" class="pl-mini-chip"><img src="/images/super-lig/1895.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Beşiktaş</span></a><a href="/super-lig/corum-fk/" class="pl-mini-chip"><img src="/images/super-lig/132334.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Çorum FK</span></a><a href="/super-lig/erzurumspor/" class="pl-mini-chip"><img src="/images/super-lig/19267.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Erzurumspor</span></a><a href="/super-lig/eyupspor/" class="pl-mini-chip"><img src="/images/super-lig/20729.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Eyüpspor</span></a><a href="/super-lig/fenerbahce/" class="pl-mini-chip"><img src="/images/super-lig/436.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Fenerbahçe</span></a><a href="/super-lig/gaziantep-fk/" class="pl-mini-chip"><img src="/images/super-lig/20070.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Gaziantep FK</span></a><a href="/super-lig/genclerbirligi/" class="pl-mini-chip"><img src="/images/super-lig/996.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Gençlerbirliği</span></a><a href="/super-lig/goztepe/" class="pl-mini-chip"><img src="/images/super-lig/789.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Göztepe</span></a><a href="/super-lig/kasimpasa/" class="pl-mini-chip"><img src="/images/super-lig/6870.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Kasımpaşa</span></a><a href="/super-lig/kocaelispor/" class="pl-mini-chip"><img src="/images/super-lig/995.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Kocaelispor</span></a><a href="/super-lig/konyaspor/" class="pl-mini-chip"><img src="/images/super-lig/7648.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Konyaspor</span></a><a href="/super-lig/rizespor/" class="pl-mini-chip"><img src="/images/super-lig/7656.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Rizespor</span></a><a href="/super-lig/samsunspor/" class="pl-mini-chip"><img src="/images/super-lig/11429.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Samsunspor</span></a><a href="/super-lig/trabzonspor/" class="pl-mini-chip"><img src="/images/super-lig/997.png" alt="" width="16" height="16" loading="lazy" onerror="this.src='/favicon.png';" /><span>Trabzonspor</span></a></div>
