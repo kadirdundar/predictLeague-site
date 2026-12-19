@@ -1623,10 +1623,10 @@
    "timeValid": true,
    "homeTeamId": 6870,
    "awayTeamId": 436,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888363,
@@ -1634,10 +1634,10 @@
    "timeValid": true,
    "homeTeamId": 132335,
    "awayTeamId": 789,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888217,
