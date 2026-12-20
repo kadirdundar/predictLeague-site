@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180" fill="none">
+ <defs>
+  <pattern id="grass" width="108" height="300" patternUnits="userSpaceOnUse"><rect width="54" height="300" fill="#58ffb8" opacity=".07"/></pattern>
+  <g id="player"><circle r="15" fill="#70ffd4" opacity=".18"/><circle r="7" fill="#70ffd4" stroke="#ddfff5" stroke-width="2"/></g>
+  <g id="opponent"><circle r="13" fill="white" opacity=".13"/><circle r="6" fill="#f5fffb"/></g>
+ </defs>
+ <g transform="translate(310 92) skewX(-32) rotate(-11) scale(1 .85)" stroke="#8affd9" stroke-opacity=".44" stroke-width="1.7">
+  <rect x="-243" y="-150" width="486" height="300" fill="url(#grass)"/>
+  <path d="M0-150V150M243-88H166V88H243M243-43H218V43H243M-243-88H-166V88H-243M-243-43H-218V43H-243M166-35Q126 0 166 35M-166-35Q-126 0-166 35"/>
+  <circle r="44"/><circle r="3" fill="#98ffdf"/>
+ </g>
+ <path d="M121 135L215 52L299 116Q355 64 426 62" stroke="#97ffdf" stroke-dasharray="5 5" stroke-width="2"/>
+ <path d="M414 54L429 62L414 71" stroke="#97ffdf" stroke-width="2.5"/>
+ <use href="#player" x="121" y="135"/><use href="#player" x="215" y="52"/><use href="#player" x="299" y="116"/>
+ <use href="#opponent" x="344" y="33"/><use href="#opponent" x="225" y="150"/><use href="#opponent" x="391" y="112"/>
+</svg>

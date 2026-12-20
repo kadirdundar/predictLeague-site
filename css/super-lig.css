@@ -1,0 +1,122 @@
+body {padding:0;background:#f4f6f9;color:#182337;--green:#007965;--line:#e5e9ef;--muted:#647287}
+.pl-shell {max-width:none;border:0;border-radius:0;background:none;box-shadow:none}
+.pl-topbar {padding:0 max(4%,(100% - 1140px)/2);height:70px;border-color:var(--line)}
+.pl-brand {font-size:19px;letter-spacing:-.7px}
+.pl-brand-badge {border:0;background:none}
+.pl-brand-badge img {width:34px;height:34px}
+.pl-topbar-actions {gap:26px;height:100%}
+.pl-topbar-actions a {display:flex;align-items:center;border:0;background:none;box-shadow:none;color:#536177;font-size:14px;height:100%;border-radius:0;padding:0 3px}
+.pl-topbar-actions .pl-btn-primary {color:var(--green) !important;border-bottom:3px solid var(--green);padding-top:3px}
+.pl-main {width:min(92%,1140px);margin:26px auto;padding:0;gap:24px}
+.sim-banner {background:linear-gradient(90deg,#0a2331 12%,#0a2c36 49%,transparent 75%),url(/images/super-lig/pitch.svg) right center/auto 100% no-repeat,linear-gradient(115deg,#082435 40%,#076958);padding:28px 34px 32px;color:white;border-radius:20px}
+.sim-banner div {font-size:12px;letter-spacing:1.4px;font-weight:800;color:#8df2d1;display:flex;gap:10px;align-items:center}
+.sim-flag {font:21px/1 system-ui}
+.sim-banner h1 {font-size:clamp(30px,3.3vw,42px);letter-spacing:-1.6px;margin:5px 0 7px;font-weight:800;line-height:1.3}
+.sim-banner p {color:#deeaee;font-size:15px;max-width:61%}
+.sim-panels {display:grid;grid-template-columns:1fr 1.07fr;gap:22px;margin-top:22px;align-items:start}
+.sim-card {background:white;border:1px solid var(--line);box-shadow:0 3px 8px #19294b05;border-radius:18px;min-width:0;overflow:hidden}
+.sim-head,.sim-head h2,#sim button,.sim-nav,.sim-filters,.sim-tabs,.fixture span,.fixture div,.sim-row>span:first-child,.sim-foot {display:flex;align-items:center}
+.sim-head,.sim-foot {justify-content:space-between}
+.sim-head {padding:21px 23px 16px;height:69px}
+.sim-head h2 {font-size:19px;letter-spacing:-.6px;gap:10px;font-weight:800}
+#sim svg {display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#sim h2 svg {color:var(--green);width:22px;height:22px}
+#sim :is(button,select,input) {font-family:inherit;color:inherit}
+#sim button,#sim select {cursor:pointer;background:none;border:0;font-weight:700;font-size:13px;justify-content:center;gap:6px}
+#sim button:disabled {cursor:default;opacity:.5}
+#sim button:not(:disabled):not([aria-pressed=true]):hover {color:var(--green);background:#edf9f6}
+#sim #reset {color:#55637b;padding:5px;border-radius:6px}
+.sim-filters,.sim-tabs {margin:0 22px 17px;gap:12px;height:44px}
+#sim select,.sim-nav {flex:1;min-width:0;border:1px solid #dbe1e9;border-radius:10px;height:100%;color:#344358}
+#sim select {padding:0 12px;background:white;border-right:10px solid white;outline:1px solid #dbe1e9;outline-offset:-1px}
+#sim select:focus-visible {outline:2px solid var(--green)}
+.sim-nav {justify-content:space-between;font-size:13px;font-weight:700}
+.sim-nav button {height:100%;width:35px;border-radius:9px}
+.sim-tabs {background:#f0f3f7;padding:4px;border-radius:11px;gap:2px}
+#sim .sim-tabs button {flex:1;height:100%;border-radius:8px;color:#58687c;white-space:nowrap}
+#sim .sim-tabs [aria-pressed=true] {background:#007d68;color:white;box-shadow:0 2px 4px #005d5120}
+.fixture,.sim-row {display:grid;align-items:center;border-top:1px solid #edf0f4;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
+.fixture {grid-template-columns:1fr auto 1fr;gap:4px 15px;min-height:62px;padding:8px 10px}
+.fixture span {gap:10px}
+.fixture span:first-child {justify-content:flex-end;text-align:right}
+.fixture div {gap:6px;color:#8b98a9}
+.fixture input {border:1px solid #d7dfe9;border-radius:8px;background:#f8fafc;text-align:center;width:36px;height:37px;font-size:17px;font-weight:800}
+#sim input {color:#152639}
+.fixture input::placeholder {color:#92a0b4}
+.fixture input:focus {outline:2px solid #079378}
+#result-hint {color:var(--muted);font-size:12px;text-align:center;padding:0 8px 12px;font-weight:600}
+.fixture .outcomes {grid-column:1/-1;justify-content:center;margin:3px 0;gap:5px}
+.outcomes small {color:var(--muted);margin-right:5px}
+#sim .outcomes button {border:1px solid var(--line);background:#fff;border-radius:7px;font-size:11px;min-height:29px;padding:0 10px;color:#465469}
+#sim .outcomes button[aria-pressed=true] {background:var(--green);color:white;border-color:transparent}
+#sim .outcomes button:nth-of-type(2)[aria-pressed=true] {background:#52627a}
+#sim .outcomes button:last-child[aria-pressed=true] {background:#bc3d4c}
+@media(min-width:901px) {
+ #games {max-height:548px;overflow:auto}
+}
+#sim img {object-fit:contain;flex-shrink:0}
+.picked,.focused {background:#f1fcf8}
+#sim .picked input {background:white;color:var(--green);border-color:#7dcab7}
+.sim-row {grid-template-columns:minmax(0,1fr) 17% 24% 14%;padding:0 22px;min-height:54px;text-align:right}
+.sim-row>span:first-child {gap:11px;text-align:left}
+.sim-row>span:nth-child(2),.sim-labels,.sim-row>span:last-child {color:var(--muted);font-weight:600}
+.sim-labels {background:#f8fafc;min-height:36px;font-size:12px}
+.sim-labels span:nth-child(3) {text-align:center}
+.sim-row strong {display:flex;gap:9px;align-items:center;justify-content:flex-end;font-weight:800}
+.sim-row em {width:45%;height:6px;border-radius:5px;background:#e9eff2;overflow:hidden}
+.sim-row i {display:block;height:100%;border-radius:5px;background:#06aa88}
+.sim-row span.gain {color:#008361}
+.sim-row span.loss {color:#cb424b}
+#sim #expand {width:100%;height:49px;color:var(--green);border-top:1px solid var(--line)}
+.sim-foot {padding:16px 22px;font-size:12px;font-weight:600;color:var(--muted);border-top:1px solid var(--line)}
+.sim-foot a {display:none;color:var(--green)}
+.sl-details {display:flex;flex-direction:column;gap:14px;width:min(100%,760px);align-self:center}
+@media(max-width:1090px) {
+ .sim-panels {gap:14px}
+ .sim-row,.fixture {font-size:12px;padding-inline:10px}
+ .sim-tabs,.sim-filters {margin-inline:10px}
+ #sim .sim-tabs button {font-size:12px}
+ .fixture {column-gap:8px}
+ .fixture span {gap:5px}
+ .sim-banner p {max-width:55%}
+}
+@media(max-width:900px) {
+ .pl-main {max-width:640px;margin-top:16px}
+ .sim-panels {grid-template-columns:100%;margin-top:14px}
+ .sim-banner {padding:22px;background-size:auto,auto 80%,auto;background-position:center,right -130px center,center}
+ .sim-banner p {font-size:13px;max-width:65%}
+ .sim-foot a {display:block}
+ #games {max-height:320px;overflow:auto}
+ .sim-row,.fixture {font-size:14px}
+ .sim-head {height:60px;padding:15px}
+}
+@media(max-width:550px) {
+ .pl-topbar {height:58px;gap:6px}
+ .pl-brand {font-size:15px;gap:5px}
+ .pl-brand-badge,.pl-brand-badge img {width:26px;height:26px}
+ .pl-topbar-actions {gap:8px}
+ .pl-topbar-actions a {font-size:11px}
+ .pl-main {width:95%}
+ .sim-banner {padding:18px 15px;background-position:center,right -110px top,center;background-size:auto,auto 65%,auto}
+ .sim-banner h1 {font-size:25px;letter-spacing:-1px}
+ .sim-banner p {max-width:100%;font-size:12px}
+ .sim-banner div {font-size:10px}
+ .sim-head h2 {font-size:17px}
+ .sim-tabs,.sim-filters {margin-bottom:10px;gap:4px;height:41px}
+ #sim select,.sim-nav,#sim .sim-tabs button {font-size:11px}
+ .sim-nav button {width:24px}
+ .sim-tabs i {display:none}
+ .fixture,.sim-row {font-size:clamp(10px,3vw,13px);padding-inline:6px;min-height:49px}
+ .fixture {column-gap:5px}
+ .fixture input {width:30px;height:33px;font-size:16px}
+ .fixture div {gap:2px}
+ #sim img {width:19px;height:19px}
+ .sim-row>span:first-child {gap:5px}
+ .sim-row em {width:29%}
+ .sim-row strong {gap:4px}
+ .sim-labels {min-height:34px}
+ .sim-foot {padding:12px}
+ #games {max-height:283px}
+ #sim .outcomes button {padding:0 6px;min-height:32px;font-size:10.5px}
+ .outcomes small {font-size:10px}
+}
