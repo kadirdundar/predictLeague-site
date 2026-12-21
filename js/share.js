@@ -605,7 +605,10 @@ window.predictLeagueShare = {
 
         ctx.textAlign = 'left'; // drawMoneyScale leaves the alignment centred
         ctx.fillStyle = muted;
-        ctx.font = font(600, 30);
+        // One size for all facts, small enough that the longest is not cut off
+        let factSize = 32;
+        do { factSize -= 2; ctx.font = font(600, factSize); }
+        while (factSize > 22 && d.facts.some(fact => ctx.measureText(fact).width > W - 2 * M));
         let fy = 1070;
         for (const fact of d.facts) {
             ctx.fillText(this.truncateText(ctx, fact, W - 2 * M), M, fy);

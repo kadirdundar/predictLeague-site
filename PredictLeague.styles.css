@@ -3477,7 +3477,7 @@ main[b-fkfdux23fq] {
 .mz-modes select[b-lhwjexizcr] { flex: 1.45; min-width: 0; padding: 0 10px; border: 0; border-radius: 11px; color: var(--tk-ink); background: var(--tk-surface); font: 600 14px var(--tk-font); }
 .mz-modes [aria-pressed=true][b-lhwjexizcr] { color: white; background: #0563c4; }
 .mz-examples[b-lhwjexizcr] { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(145px,46%),1fr)); gap: 8px; margin: 14px 0; }
-.mz-examples button[b-lhwjexizcr] { min-width: 0; padding: 13px; background: var(--tk-surface); text-align: left; color: var(--tk-ink); border: 1px solid var(--tk-sep); border-radius: 14px; cursor: pointer; }
+.mz-examples button[b-lhwjexizcr] { display: flex; flex-direction: column; min-width: 0; padding: 13px; background: var(--tk-surface); text-align: left; color: var(--tk-ink); border: 1px solid var(--tk-sep); border-radius: 14px; cursor: pointer; }
 .mz-examples span[b-lhwjexizcr] { color: var(--tk-ink-2); font: 500 13px var(--tk-font); }
 .mz-examples strong[b-lhwjexizcr] { display: block; margin-top: 4px; font: 650 17px var(--tk-font); overflow-wrap: anywhere; }
 .mz-examples button:hover[b-lhwjexizcr], .mz-examples [aria-pressed=true][b-lhwjexizcr] { border-color: var(--tk-accent); background: var(--tk-accent-soft); }
