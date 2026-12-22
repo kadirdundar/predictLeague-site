@@ -1711,10 +1711,10 @@
    "timeValid": true,
    "homeTeamId": 997,
    "awayTeamId": 995,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "isFinished": true,
+   "status": "STATUS_FULL_TIME"
   },
   {
    "id": 401888213,
