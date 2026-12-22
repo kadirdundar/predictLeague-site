@@ -81,6 +81,14 @@
         },
         {
           "@type": "Question",
+          "name": "Rizespor'un şampiyon olma ihtimali var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yok denecek kadar az. 10.000 sezon simülasyonunun hiçbirinde Rizespor şampiyon olmadı; yine de kalan maçların hepsini kazanırsa 77 puana ulaşabilir."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Rizespor kaç puan alırsa şampiyon olur?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -788,6 +796,7 @@ a { color: inherit; text-decoration: none; }
 .sl-dist .b i.eu { background: var(--pl-playoff); }
 .sl-dist .b i.rel { background: var(--pl-elim); }
 .sl-dist .p { color: var(--pl-ink-soft); font-weight: 700; text-align: right; }
+.sl-answer { margin: 0; font-size: 16px; line-height: 1.4; font-weight: 800; color: var(--pl-ink); }
 .sl-thr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 @media (max-width: 420px) {
   .sl-thr { grid-template-columns: 1fr; }
@@ -822,10 +831,11 @@ a { color: inherit; text-decoration: none; }
         <div class="pl-hero-header">
           <div class="pl-team-crest"><img src="/images/super-lig/7656.png" alt="" width="36" height="36" loading="lazy" onerror="this.src='/favicon.png';" /></div>
           <div class="pl-hero-meta">
-            <h1>Rizespor Avrupa'ya Gider mi?</h1>
-            <div class="pl-tags-row"><span class="pl-tag">🇹🇷 Süper Lig 2026/27</span><span class="pl-tag">9. sıra · 23 puan</span></div>
+            <h1>Rizespor'un Avrupa'ya Gitme İhtimali Yüzde Kaç?</h1>
+            <div class="pl-tags-row"><span class="pl-tag">🇹🇷 Süper Lig 2026/27</span></div>
           </div>
         </div>
+        <p class="sl-answer">%0,4 · 9. sıra, 23 puan, liderin 16 puan gerisinde</p>
         <div class="pl-forecast">
           <div class="pl-stat-box"><div class="lbl">Şampiyonluk</div><div class="val top8">%0</div></div>
           <div class="pl-stat-box"><div class="lbl">Avrupa (ilk 4)</div><div class="val playoff">%0,4</div></div>
@@ -1074,6 +1084,10 @@ a { color: inherit; text-decoration: none; }
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">Rizespor Avrupa kupalarına gider mi?</h3>
           <p class="pl-faq-a">Modele göre Rizespor'un ligi ilk 4'te bitirip Avrupa kupalarına gitme ihtimali %0,4, küme düşme ihtimali %0,1. Şu an 9. sırada, 23 puan (7G 2B 7M, averaj -2).</p>
+        </div>
+        <div class="pl-faq-unit">
+          <h3 class="pl-faq-q">Rizespor'un şampiyon olma ihtimali var mı?</h3>
+          <p class="pl-faq-a">Yok denecek kadar az. 10.000 sezon simülasyonunun hiçbirinde Rizespor şampiyon olmadı; yine de kalan maçların hepsini kazanırsa 77 puana ulaşabilir.</p>
         </div>
         <div class="pl-faq-unit">
           <h3 class="pl-faq-q">Rizespor kaç puan alırsa şampiyon olur?</h3>
