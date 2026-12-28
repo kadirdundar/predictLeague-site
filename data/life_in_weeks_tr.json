@@ -1,0 +1,593 @@
+{
+ "hub": {
+  "meta": "80 yıl 4.160 haftadır. Doğum tarihini seç, yaşadığın ve kalan haftalarını tek bir takvimde gör. Yaşa göre hafta tablosu ve TÜİK ömür ortalamaları.",
+  "lead": "80 yıllık bir ömür 4.160 hafta eder. Doğum tarihini seç: yaşadığın her hafta dolu, kalan her hafta boş bir kutu olarak tek bir sayfada görünsün.",
+  "sections": [
+   {
+    "h": "Kaç yaşında kaç hafta yaşanmış olur?",
+    "p": [
+     "Her yaş 52 haftalık bir satırdır. 20 yaşına gelen biri 80 yıllık takvimin dörtte birini, 40 yaşına gelen yarısını doldurmuştur."
+    ],
+    "cols": [
+     "Yaş",
+     "Yaşanan hafta",
+     "80 yaşına kalan",
+     "Dolan kısım"
+    ],
+    "rows": [
+     [
+      "10",
+      "520",
+      "3.640",
+      "%12,5"
+     ],
+     [
+      "18",
+      "936",
+      "3.224",
+      "%22,5"
+     ],
+     [
+      "20",
+      "1.040",
+      "3.120",
+      "%25"
+     ],
+     [
+      "25",
+      "1.300",
+      "2.860",
+      "%31,3"
+     ],
+     [
+      "30",
+      "1.560",
+      "2.600",
+      "%37,5"
+     ],
+     [
+      "35",
+      "1.820",
+      "2.340",
+      "%43,8"
+     ],
+     [
+      "40",
+      "2.080",
+      "2.080",
+      "%50"
+     ],
+     [
+      "50",
+      "2.600",
+      "1.560",
+      "%62,5"
+     ],
+     [
+      "60",
+      "3.120",
+      "1.040",
+      "%75"
+     ],
+     [
+      "70",
+      "3.640",
+      "520",
+      "%87,5"
+     ]
+    ]
+   },
+   {
+    "h": "Hayat takvimi nedir, nasıl okunur?",
+    "p": [
+     "Hayat takvimi, bir ömrü haftalık kutulara bölen tek sayfalık bir çizelgedir. Soldan sağa bir satır bir yıl, yukarıdan aşağıya her satır bir yaştır.",
+     "Fikir, 2014'te Wait But Why sitesindeki “Your Life in Weeks” yazısıyla yayıldı. Kökü daha eski: Latince “memento mori” (ölümlü olduğunu hatırla) sözü, zamanı bilerek kullanmayı öğütler."
+    ]
+   },
+   {
+    "h": "Türkiye'de ortalama ömür kaç hafta?",
+    "p": [
+     "Türkiye'de doğuşta beklenen yaşam süresi 78,5 yıl, yani yaklaşık 4.082 hafta. Kadınlarda 81,1 yıl (4.217 hafta), erkeklerde 75,9 yıl (3.947 hafta). Takvimdeki ömür süresini bu değerlere göre değiştirebilirsin.",
+     "Kaynak: TÜİK Hayat Tabloları 2023-2025. Rakamlar ortalamadır, kişisel tahmin değildir; haftalar yılda 52 hafta ile hesaplandı."
+    ]
+   },
+   {
+    "h": "80 yıl tam olarak kaç haftadır?",
+    "q": true,
+    "p": [
+     "Yılda 52 hafta sayılırsa 4.160 hafta. Bir yıl aslında 52,18 hafta sürdüğü için takvime göre tam karşılığı yaklaşık 4.174 haftadır. Çizelgede her satır bir yaşa denk gelsin diye 52 kullanılır."
+    ]
+   },
+   {
+    "h": "Hayat takvimi ne işe yarar?",
+    "q": true,
+    "p": [
+     "Uzak bir hedefi sayılabilir hâle getirir. “Beş yıl sonra” yerine 260 kutu görürsün; bir dil öğrenmek, borcu kapatmak ya da uzun bir yolculuk için kaç haftan olduğunu işaretleyebilirsin."
+    ]
+   }
+  ]
+ },
+ "screen": {
+  "meta": "Günde 4 saat telefon yılda 61 tam gün eder. Günlük ekran süreni gir, kalan ömründe kaç yılın telefona gittiğini ve azaltırsan ne kazandığını gör.",
+  "lead": "Günde 4,5 saat ekran, yılda 68 tam gün demektir. 28 yaşındaki biri bu hızla 80 yaşına kadar 9,8 yılını ekrana bakarak geçirir. Kendi süreni aşağıda seç.",
+  "sections": [
+   {
+    "h": "Günde kaç saat telefon, ömürden kaç yıl götürür?",
+    "p": [
+     "“Tam gün” 24 saat aralıksız demektir. Son sütun, uykudan kalan 16,5 saatin ne kadarının ekrana gittiğini gösterir."
+    ],
+    "cols": [
+     "Günlük süre",
+     "Yılda tam gün",
+     "10 yılda",
+     "50 yılda",
+     "Uyanık zamanın"
+    ],
+    "rows": [
+     [
+      "1 saat",
+      "15 gün",
+      "0,4 yıl",
+      "2,1 yıl",
+      "%6"
+     ],
+     [
+      "2 saat",
+      "30 gün",
+      "0,8 yıl",
+      "4,2 yıl",
+      "%12"
+     ],
+     [
+      "3 saat",
+      "46 gün",
+      "1,2 yıl",
+      "6,2 yıl",
+      "%18"
+     ],
+     [
+      "4 saat",
+      "61 gün",
+      "1,7 yıl",
+      "8,3 yıl",
+      "%24"
+     ],
+     [
+      "5 saat",
+      "76 gün",
+      "2,1 yıl",
+      "10,4 yıl",
+      "%30"
+     ],
+     [
+      "6 saat",
+      "91 gün",
+      "2,5 yıl",
+      "12,5 yıl",
+      "%36"
+     ],
+     [
+      "7 saat",
+      "107 gün",
+      "2,9 yıl",
+      "14,6 yıl",
+      "%42"
+     ],
+     [
+      "8 saat",
+      "122 gün",
+      "3,3 yıl",
+      "16,7 yıl",
+      "%48"
+     ]
+    ]
+   },
+   {
+    "h": "Türkiye'de sosyal medyada ne kadar zaman geçiyor?",
+    "p": [
+     "DataReportal'ın Digital 2027 raporuna göre Türkiye'deki internet kullanıcıları sosyal medya ve kısa videoya haftada 26 saat 18 dakika ayırıyor; dünya ortalaması 19 saat 18 dakika.",
+     "Bu, günde yaklaşık 3 saat 45 dakika ve yılda 57 tam gün eder. Aynı hızla 50 yılda 7,8 yıl yapar. Çevrim içi haber, podcast ve internet televizyonu bu süreye dahil değil."
+    ]
+   },
+   {
+    "h": "Ekran süresini azaltınca ne kazanırsın?",
+    "p": [
+     "Küçük kesintiler yıllara yayılınca büyür. Kitap sayısı, kitap başına 7 saat okuma varsayımıyla hesaplandı."
+    ],
+    "cols": [
+     "Günde azalan",
+     "Yılda kazanılan",
+     "Karşılığı",
+     "30 yılda"
+    ],
+    "rows": [
+     [
+      "15 dakika",
+      "91 saat",
+      "13 kitap",
+      "0,3 yıl"
+     ],
+     [
+      "30 dakika",
+      "183 saat",
+      "26 kitap",
+      "0,6 yıl"
+     ],
+     [
+      "1 saat",
+      "365 saat",
+      "52 kitap",
+      "1,2 yıl"
+     ],
+     [
+      "2 saat",
+      "730 saat",
+      "104 kitap",
+      "2,5 yıl"
+     ]
+    ]
+   },
+   {
+    "h": "Telefonda ekran süresine nereden bakılır?",
+    "q": true,
+    "p": [
+     "iPhone'da Ayarlar > Ekran Süresi, Android'de Ayarlar > Dijital Denge ve ebeveyn denetimleri. Tek güne değil haftalık ortalamaya bak, sonra o sayıyı yukarıdaki hesaplayıcıya gir. Menü adları modele göre biraz değişebilir."
+    ]
+   },
+   {
+    "h": "İş için bakılan ekran da sayılıyor mu?",
+    "q": true,
+    "p": [
+     "Hesaplayıcıda hayır: iş ve okul ayrı bir ayardır. Ekran süresine yalnızca kendi isteğinle geçirdiğin zamanı yaz; yoksa aynı saatler iki kez sayılır."
+    ]
+   }
+  ]
+ },
+ "25": {
+  "meta": "25 yaş 1.300 hafta eder ve 80 yıllık takvimin %31'ini doldurur. 25-35 arasındaki 520 haftanın nereye gittiğini ve ailenle kalan zamanı hesapla.",
+  "lead": "25 yaşında 1.300 hafta yaşamış oluyorsun; 80 yıllık takvimde 2.860 kutu daha boş. En çok kararın verildiği on yılın, yani sonraki 520 haftanın hesabı aşağıda.",
+  "sections": [
+   {
+    "h": "25 ile 35 yaş arasındaki 520 hafta nereye gidiyor?",
+    "p": [
+     "Günde 7,5 saat uyku, haftanın geneline yayılmış 6 saat iş, 2,5 saat yemek ve yol, 4,5 saat ekran varsayımıyla on yılın dağılımı:"
+    ],
+    "cols": [
+     "Ne için",
+     "Günde",
+     "10 yılda",
+     "Hafta"
+    ],
+    "rows": [
+     [
+      "Uyku",
+      "7,5 saat",
+      "3,1 yıl",
+      "162"
+     ],
+     [
+      "İş ya da okul",
+      "6,0 saat",
+      "2,5 yıl",
+      "130"
+     ],
+     [
+      "Yemek, yol, bakım",
+      "2,5 saat",
+      "1,0 yıl",
+      "54"
+     ],
+     [
+      "Ekran",
+      "4,5 saat",
+      "1,9 yıl",
+      "98"
+     ],
+     [
+      "Sana kalan",
+      "3,5 saat",
+      "1,5 yıl",
+      "76"
+     ]
+    ]
+   },
+   {
+    "h": "Ailenle geçirecek kaç günün kaldı?",
+    "p": [
+     "Çoğu insan aile evinden ayrılınca anne ve babasını yılda birkaç hafta görür. TÜİK'e göre 50 yaşındaki birinin ortalama 31,3 yılı var. Onları yılda 10 gün görüyorsan bu 313 gün, yani bir yıldan az eder. Yılda 20 güne çıkarmak bu süreyi 626 güne taşır."
+    ]
+   },
+   {
+    "h": "25 yaşında bir beceriye kaç saat ayırabilirsin?",
+    "p": [
+     "Haftada 5 saat, 30 yaşına kadar 1.300 saat; 35 yaşına kadar 2.600 saat eder. Haftada 5 saati bulmak için günlük ekrandan 45 dakika ayırmak yeterli. Bunu iki katına çıkarırsan 2.600 saate 30 yaşında ulaşırsın."
+    ]
+   },
+   {
+    "h": "25 yaş kaç gün eder?",
+    "q": true,
+    "p": [
+     "Artık yıllarla birlikte yaklaşık 9.131 gün ve 219.146 saat. 10.000. günün ise 27 yaşını geçtikten yaklaşık 4,5 ay sonra gelir."
+    ]
+   },
+   {
+    "h": "25 yaşında ömrün ne kadarı geçmiş olur?",
+    "q": true,
+    "p": [
+     "80 yıllık takvimde %31,3. TÜİK'in 78,5 yıllık ortalamasına göre %31,8."
+    ]
+   }
+  ]
+ },
+ "30": {
+  "meta": "30 yaşında 1.560 hafta yaşanmış olur. TÜİK'e göre 30 yaşındaki birinin ortalama 50,3 yılı, yani 2.616 haftası var. Kadın ve erkek için ayrı tablo.",
+  "lead": "30 yaş 1.560 hafta demek. TÜİK'e göre bu yaştaki birinin önünde ortalama 50,3 yıl, yani 2.616 hafta var: yaşadığından bin haftadan fazla uzun bir dönem.",
+  "sections": [
+   {
+    "h": "30 yaşındaki birinin ortalama kaç yılı kaldı?",
+    "p": [
+     "30 yaşına ulaşmış olmak ortalamayı yükseltir: doğuşta 78,5 yıl olan beklenti 80,3 yaşa çıkar. Kadınlarla erkekler arasındaki fark 4,9 yıldır."
+    ],
+    "cols": [
+     "",
+     "Ortalama kalan ömür",
+     "Hafta",
+     "Ulaşılan yaş"
+    ],
+    "rows": [
+     [
+      "Genel",
+      "50,3 yıl",
+      "2.616",
+      "80,3"
+     ],
+     [
+      "Kadın",
+      "52,7 yıl",
+      "2.740",
+      "82,7"
+     ],
+     [
+      "Erkek",
+      "47,8 yıl",
+      "2.486",
+      "77,8"
+     ]
+    ],
+    "after": "Kaynak: TÜİK Hayat Tabloları 2023-2025. Rakamlar ortalamadır, kişisel tahmin değildir; haftalar yılda 52 hafta ile hesaplandı."
+   },
+   {
+    "h": "30'lu yaşlarda birikim için kaç haftan var?",
+    "p": [
+     "40 yaşına kadar 520 hafta, yani 120 maaş günü var. Haftada 1.000 TL kenara koymak, getiri hariç 520.000 TL eder; haftada 2.500 TL ise 1,3 milyon TL. Enflasyon ve getiri etkisini Birikim Hedefi aracında görebilirsin."
+    ]
+   },
+   {
+    "h": "Günde bir saat ne fark eder?",
+    "p": [
+     "Kalan 50,3 yıl boyunca günde bir saat, toplam 2,1 yıl eder. Günde 4 saat ekran kullanan 30 yaşındaki biri 80 yaşına kadar 8,3 yılını ekrana verir; bunu 3 saate indirmek 2,1 yılı geri kazandırır."
+    ]
+   },
+   {
+    "h": "30 yaş kaç gün eder?",
+    "q": true,
+    "p": [
+     "Yaklaşık 10.957 gün. Bir milyar saniye ise 31 yaş 8 ay civarında dolar."
+    ]
+   },
+   {
+    "h": "30 yaş hayat takviminin neresinde?",
+    "q": true,
+    "p": [
+     "80 satırlık takvimde 30. satırın sonunda: kutuların %37,5'i dolu, 2.600 kutu boş."
+    ]
+   }
+  ]
+ },
+ "40": {
+  "meta": "40 yaşında 2.080 hafta yaşanır, 80 yıllık ömrün yarısı dolar. TÜİK'e göre ortalama 40,7 yıl kalır. Çocuğunla kalan yazlar ve emekliliğe kalan haftalar.",
+  "lead": "40 yaş, 80 yıllık takvimin tam ortası: 2.080 hafta geride, 2.080 hafta önünde. TÜİK verisi de aynı yeri gösteriyor; 40 yaşındaki birinin ortalama 40,7 yılı var.",
+  "sections": [
+   {
+    "h": "40 yaş gerçekten ömrün yarısı mı?",
+    "p": [
+     "Ortalamaya bakılırsa neredeyse tam olarak evet. Erkekler yarıyı biraz önce geçmiştir, kadınların önündeki süre ise yaşadıklarından uzundur."
+    ],
+    "cols": [
+     "",
+     "Ortalama kalan ömür",
+     "Hafta",
+     "Ulaşılan yaş"
+    ],
+    "rows": [
+     [
+      "Genel",
+      "40,7 yıl",
+      "2.116",
+      "80,7"
+     ],
+     [
+      "Kadın",
+      "43,0 yıl",
+      "2.236",
+      "83,0"
+     ],
+     [
+      "Erkek",
+      "38,3 yıl",
+      "1.992",
+      "78,3"
+     ]
+    ],
+    "after": "Kaynak: TÜİK Hayat Tabloları 2023-2025. Rakamlar ortalamadır, kişisel tahmin değildir; haftalar yılda 52 hafta ile hesaplandı."
+   },
+   {
+    "h": "Çocuğunla kaç yaz tatilin kaldı?",
+    "p": [
+     "18 yaşına kadar kalan yazlar, evden ayrılmadan önce birlikte geçirilecek uzun tatillerin yaklaşık sayısıdır."
+    ],
+    "cols": [
+     "Çocuğun yaşı",
+     "18'e kalan yaz",
+     "Hafta sonu",
+     "Sen kaç yaşında olursun"
+    ],
+    "rows": [
+     [
+      "2",
+      "16",
+      "832",
+      "56"
+     ],
+     [
+      "5",
+      "13",
+      "676",
+      "53"
+     ],
+     [
+      "8",
+      "10",
+      "520",
+      "50"
+     ],
+     [
+      "10",
+      "8",
+      "416",
+      "48"
+     ],
+     [
+      "12",
+      "6",
+      "312",
+      "46"
+     ],
+     [
+      "15",
+      "3",
+      "156",
+      "43"
+     ]
+    ]
+   },
+   {
+    "h": "Emekliliğe kaç hafta var?",
+    "p": [
+     "60 yaşa 1.040, 65 yaşa 1.300 hafta. Haftada ortalama 42 saat çalışan biri için 65 yaşına kadar 54.600 iş saati demektir. Emeklilik yaşın sigorta başlangıç tarihine göre değişir; kesin tarih için e-Devlet'e bak."
+    ]
+   },
+   {
+    "h": "40 yaşında yeni bir şeye başlamak için geç mi?",
+    "q": true,
+    "p": [
+     "Haftada 4 saat ayıran biri 50 yaşına kadar 2.080 saat çalışmış olur. Takvime göre önünde, doğumundan bugüne kadar geçen kadar zaman var."
+    ]
+   },
+   {
+    "h": "40 yaşında ekran süresi ne kadar yer tutar?",
+    "q": true,
+    "p": [
+     "Günde 3,5 saatle 80 yaşına kadar 5,8 yıl. Günde 2 saate inersen bunun 2,5 yılı sana kalır."
+    ]
+   }
+  ]
+ },
+ "50": {
+  "meta": "50 yaşındaki birinin TÜİK'e göre ortalama 31,3 yılı var: 1.628 hafta, 31 yaz. Kadın ve erkek için kalan süre, emeklilik sonrası ve kaç kez hesabı.",
+  "lead": "50 yaşında 2.600 hafta yaşanmış olur. TÜİK'e göre önünde ortalama 31,3 yıl var: 1.628 hafta, 31 yaz ve 31 yılbaşı.",
+  "sections": [
+   {
+    "h": "50 yaşındaki kadın ve erkek ortalama kaç yıl daha yaşar?",
+    "p": [
+     "50 yaşına ulaşanların ortalaması 81,3 yaşa çıkar; bu, doğuşta beklenen 78,5 yıldan 2,8 yıl fazladır."
+    ],
+    "cols": [
+     "",
+     "Ortalama kalan ömür",
+     "Hafta",
+     "Ulaşılan yaş"
+    ],
+    "rows": [
+     [
+      "Genel",
+      "31,3 yıl",
+      "1.628",
+      "81,3"
+     ],
+     [
+      "Kadın",
+      "33,4 yıl",
+      "1.737",
+      "83,4"
+     ],
+     [
+      "Erkek",
+      "29,0 yıl",
+      "1.508",
+      "79,0"
+     ]
+    ],
+    "after": "Kaynak: TÜİK Hayat Tabloları 2023-2025. Rakamlar ortalamadır, kişisel tahmin değildir; haftalar yılda 52 hafta ile hesaplandı."
+   },
+   {
+    "h": "Sevdiğin şeyi kaç kez daha yapabilirsin?",
+    "p": [
+     "Süreyi yıl yerine “kaç kez” diye saymak, neyi sıklaştırmak istediğini gösterir. Ortalama 31,3 yıl üzerinden:"
+    ],
+    "cols": [
+     "Ne sıklıkta",
+     "Kaç kez",
+     "Örnek"
+    ],
+    "rows": [
+     [
+      "Haftada bir",
+      "1.628",
+      "Dostlarla yemek"
+     ],
+     [
+      "Ayda bir",
+      "376",
+      "Şehir dışı gezi"
+     ],
+     [
+      "Yılda iki",
+      "63",
+      "Bayram buluşması"
+     ],
+     [
+      "Yılda bir",
+      "31",
+      "Yaz tatili"
+     ],
+     [
+      "Dört yılda bir",
+      "8",
+      "Dünya Kupası"
+     ]
+    ]
+   },
+   {
+    "h": "65 yaşından sonra ne kadar zaman kalıyor?",
+    "p": [
+     "50 ile 65 yaş arasında 780 hafta var. 65 yaşına gelenlerin ise ortalama 18,4 yılı daha oluyor: kadınlarda 20,0, erkeklerde 16,7 yıl. Yani 65 yaşından sonraki dönem yaklaşık 957 hafta sürüyor; 50'den 65'e kadar geçen süreden uzun."
+    ]
+   },
+   {
+    "h": "50 yaş hayat takviminde neresi?",
+    "q": true,
+    "p": [
+     "80 yıllık takvimin %62,5'i dolu, 1.560 kutu boş. 90 yaşına göre çizersen boş kutu sayısı 2.080'e çıkar."
+    ]
+   },
+   {
+    "h": "Günde 3 saat ekran 50 yaşından sonra kaç yıl eder?",
+    "q": true,
+    "p": [
+     "Ortalama kalan ömür üzerinden 3,9 yıl. Günde bir saat azaltmak 1,3 yılı, yani yaklaşık 16 ayı geri verir."
+    ]
+   }
+  ]
+ }
+}

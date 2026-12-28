@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>Hayat Takvimi (Haftalarla Ömür) ve Ekran Süresi Simülatörü</title>
-  <meta name="description" content="28 yaşında 1.456 hafta yaşandı, 2.704 hafta kaldı: günde 4,5 sa ekranla 9,8 yıl telefona gidiyor. Hayat takvimini gör." />
+  <title>Hayat Takvimi: Kaç Hafta Yaşadın, Kaç Haftan Kaldı?</title>
+  <meta name="description" content="80 yıl 4.160 haftadır. Doğum tarihini seç, yaşadığın ve kalan haftalarını tek bir takvimde gör. Yaşa göre hafta tablosu ve TÜİK ömür ortalamaları." />
   <link rel="canonical" href="https://www.stagesimulator.com/life-in-weeks/" />
   <link rel="alternate" hreflang="tr" href="https://www.stagesimulator.com/life-in-weeks/" />
   <link rel="alternate" hreflang="en" href="https://www.stagesimulator.com/en/life-in-weeks/" />
@@ -12,11 +12,11 @@
   <link rel="alternate" hreflang="es" href="https://www.stagesimulator.com/es/life-in-weeks/" />
   <link rel="alternate" hreflang="x-default" href="https://www.stagesimulator.com/en/life-in-weeks/" />
   <base href="/" />
-  <link href="_framework/dotnet.44iugetw1w.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-zHC9tOMwOyaJFyw7GIep+2s4n6ejvuFAdP8kFqeM/u0=" />
+  <link href="_framework/dotnet.ifi3kssms3.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-DkRUtrKvxI1IpeX0f4pZO1HtSCLXc2qm0FWpQJ/OwsM=" />
   <script type="importmap">{
   "imports": {
     "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
-    "./_framework/dotnet.js": "./_framework/dotnet.44iugetw1w.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.ifi3kssms3.js",
     "./_framework/dotnet.native.js": "./_framework/dotnet.native.bbiwzaak48.js",
     "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.l54crp4aof.js"
   },
@@ -24,8 +24,8 @@
   "integrity": {
     "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
     "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
-    "./_framework/dotnet.44iugetw1w.js": "sha256-zHC9tOMwOyaJFyw7GIep+2s4n6ejvuFAdP8kFqeM/u0=",
-    "./_framework/dotnet.js": "sha256-zHC9tOMwOyaJFyw7GIep+2s4n6ejvuFAdP8kFqeM/u0=",
+    "./_framework/dotnet.ifi3kssms3.js": "sha256-DkRUtrKvxI1IpeX0f4pZO1HtSCLXc2qm0FWpQJ/OwsM=",
+    "./_framework/dotnet.js": "sha256-DkRUtrKvxI1IpeX0f4pZO1HtSCLXc2qm0FWpQJ/OwsM=",
     "./_framework/dotnet.native.bbiwzaak48.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.native.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.runtime.js": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE=",
@@ -34,8 +34,8 @@
 }</script>
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.stagesimulator.com/life-in-weeks/" />
-  <meta property="og:title" content="Hayat Takvimi (Haftalarla Ömür) ve Ekran Süresi Simülatörü" />
-  <meta property="og:description" content="28 yaşında 1.456 hafta yaşandı, 2.704 hafta kaldı: günde 4,5 sa ekranla 9,8 yıl telefona gidiyor. Hayat takvimini gör." />
+  <meta property="og:title" content="Hayat Takvimi: Kaç Hafta Yaşadın, Kaç Haftan Kaldı?" />
+  <meta property="og:description" content="80 yıl 4.160 haftadır. Doğum tarihini seç, yaşadığın ve kalan haftalarını tek bir takvimde gör. Yaşa göre hafta tablosu ve TÜİK ömür ortalamaları." />
   <meta property="og:image" content="https://www.stagesimulator.com/og/life-in-weeks.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -70,18 +70,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Hayat Takvimi (Life in Weeks) nedir, 80 yıl kaç haftadır?",
+          "name": "Hayat takvimi: ömrün kaç hafta, kaçını yaşadın?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "80 yıllık insan ömrü toplam 4.160 haftadan oluşur. Yılları 52 haftalık satırlar halinde tek bir ekranda görmek, geride kalan ve önümüzde duran zamanı somutlaştırır."
+            "text": "80 yıllık bir ömür 4.160 hafta eder. Doğum tarihini seç: yaşadığın her hafta dolu, kalan her hafta boş bir kutu olarak tek bir sayfada görünsün."
           }
         },
         {
           "@type": "Question",
-          "name": "Günde 4–5 saat telefon kullanımı ömrün kaç yılını götürür?",
+          "name": "80 yıl tam olarak kaç haftadır?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Günde 7,5 saat uyuyan bir insanın uyanık olduğu süre 16,5 saattir. Günde 4,5 saat ekran süresi kalan tüm uyanık ömrün yaklaşık %27,3'ünü tüketir; 28 yaşındaki biri için bu, kalan 52 yılın 9,8 yılının kesintisiz ekrana gitmesi demektir."
+            "text": "Yılda 52 hafta sayılırsa 4.160 hafta. Bir yıl aslında 52,18 hafta sürdüğü için takvime göre tam karşılığı yaklaşık 4.174 haftadır. Çizelgede her satır bir yaşa denk gelsin diye 52 kullanılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hayat takvimi ne işe yarar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uzak bir hedefi sayılabilir hâle getirir. “Beş yıl sonra” yerine 260 kutu görürsün; bir dil öğrenmek, borcu kapatmak ya da uzun bir yolculuk için kaç haftan olduğunu işaretleyebilirsin."
           }
         }
       ]
@@ -104,13 +112,12 @@
   <div id="app">
     <div class="tks-shell">
       <div class="tk-badge">Haftalarla ömür · Ekran süresi · Memento Mori</div>
-      <h1>Kalan ömrünün kaç yılı ekrana, kaç yılı sana ait?</h1>
-      <p>80 yıllık ömür toplam 4.160 haftadır: 28 yaşında 1.456 hafta geride kalmış, önünde 2.704 hafta (52 yaz) kalmıştır. Günde 4,5 saat ekran süresiyle kalan ömrünün 9,8 yılı telefona giderken, uyku ve iş sonrası sana ait net özgür zaman 7,6 yıldır (günde 2 saat azaltırsan +4,3 yıl kazanırsın).</p>
-      <h2>80 yıllık ömürde yaşa göre kalan haftalar, ekran süresi ve özgür zaman</h2>
-      <div style="overflow-x: auto;"><table class="tk-table"><thead><tr><th>Yaş</th><th>Yaşanan Hafta</th><th>Kalan Hafta</th><th>Ekran (4,5 sa/gün)</th><th>Net Özgür Zaman</th></tr></thead><tbody><tr><td>20</td><td>1.040</td><td>3.120</td><td>11,2 yıl</td><td>8,8 yıl</td></tr><tr><td>25</td><td>1.300</td><td>2.860</td><td>10,3 yıl</td><td>8,0 yıl</td></tr><tr><td>30</td><td>1.560</td><td>2.600</td><td>9,4 yıl</td><td>7,3 yıl</td></tr><tr><td>35</td><td>1.820</td><td>2.340</td><td>8,4 yıl</td><td>6,6 yıl</td></tr><tr><td>40</td><td>2.080</td><td>2.080</td><td>7,5 yıl</td><td>5,8 yıl</td></tr><tr><td>50</td><td>2.600</td><td>1.560</td><td>5,6 yıl</td><td>4,4 yıl</td></tr><tr><td>60</td><td>3.120</td><td>1.040</td><td>3,8 yıl</td><td>2,9 yıl</td></tr></tbody></table></div>
+      <h1>Hayat takvimi: ömrün kaç hafta, kaçını yaşadın?</h1>
+      <p>80 yıllık bir ömür 4.160 hafta eder. Doğum tarihini seç: yaşadığın her hafta dolu, kalan her hafta boş bir kutu olarak tek bir sayfada görünsün.</p>
+      <h2>Kaç yaşında kaç hafta yaşanmış olur?</h2><p>Her yaş 52 haftalık bir satırdır. 20 yaşına gelen biri 80 yıllık takvimin dörtte birini, 40 yaşına gelen yarısını doldurmuştur.</p><div style="overflow-x: auto;"><table class="tk-table"><thead><tr><th>Yaş</th><th>Yaşanan hafta</th><th>80 yaşına kalan</th><th>Dolan kısım</th></tr></thead><tbody><tr><td>10</td><td>520</td><td>3.640</td><td>%12,5</td></tr><tr><td>18</td><td>936</td><td>3.224</td><td>%22,5</td></tr><tr><td>20</td><td>1.040</td><td>3.120</td><td>%25</td></tr><tr><td>25</td><td>1.300</td><td>2.860</td><td>%31,3</td></tr><tr><td>30</td><td>1.560</td><td>2.600</td><td>%37,5</td></tr><tr><td>35</td><td>1.820</td><td>2.340</td><td>%43,8</td></tr><tr><td>40</td><td>2.080</td><td>2.080</td><td>%50</td></tr><tr><td>50</td><td>2.600</td><td>1.560</td><td>%62,5</td></tr><tr><td>60</td><td>3.120</td><td>1.040</td><td>%75</td></tr><tr><td>70</td><td>3.640</td><td>520</td><td>%87,5</td></tr></tbody></table></div><h2>Hayat takvimi nedir, nasıl okunur?</h2><p>Hayat takvimi, bir ömrü haftalık kutulara bölen tek sayfalık bir çizelgedir. Soldan sağa bir satır bir yıl, yukarıdan aşağıya her satır bir yaştır.</p><p>Fikir, 2014'te Wait But Why sitesindeki “Your Life in Weeks” yazısıyla yayıldı. Kökü daha eski: Latince “memento mori” (ölümlü olduğunu hatırla) sözü, zamanı bilerek kullanmayı öğütler.</p><h2>Türkiye'de ortalama ömür kaç hafta?</h2><p>Türkiye'de doğuşta beklenen yaşam süresi 78,5 yıl, yani yaklaşık 4.082 hafta. Kadınlarda 81,1 yıl (4.217 hafta), erkeklerde 75,9 yıl (3.947 hafta). Takvimdeki ömür süresini bu değerlere göre değiştirebilirsin.</p><p>Kaynak: TÜİK Hayat Tabloları 2023-2025. Rakamlar ortalamadır, kişisel tahmin değildir; haftalar yılda 52 hafta ile hesaplandı.</p><h2>80 yıl tam olarak kaç haftadır?</h2><p>Yılda 52 hafta sayılırsa 4.160 hafta. Bir yıl aslında 52,18 hafta sürdüğü için takvime göre tam karşılığı yaklaşık 4.174 haftadır. Çizelgede her satır bir yaşa denk gelsin diye 52 kullanılır.</p><h2>Hayat takvimi ne işe yarar?</h2><p>Uzak bir hedefi sayılabilir hâle getirir. “Beş yıl sonra” yerine 260 kutu görürsün; bir dil öğrenmek, borcu kapatmak ya da uzun bir yolculuk için kaç haftan olduğunu işaretleyebilirsin.</p>
       <h2>Yaşa ve konuya göre hazır hesaplamalar</h2>
       <p><strong>Hayat Takvimi</strong> · <a href="/life-in-weeks/ekran-suresi/">Ekran süresi hesaplama</a> · <a href="/life-in-weeks/25-yas/">25 yaş hayat takvimi</a> · <a href="/life-in-weeks/30-yas/">30 yaş hayat takvimi</a> · <a href="/life-in-weeks/40-yas/">40 yaş hayat takvimi</a> · <a href="/life-in-weeks/50-yas/">50 yaş hayat takvimi</a></p>
-      <h2>Hayat Takvimi (Life in Weeks) nedir, 80 yıl kaç haftadır?</h2><p>80 yıllık insan ömrü toplam 4.160 haftadan oluşur. Yılları 52 haftalık satırlar halinde tek bir ekranda görmek, geride kalan ve önümüzde duran zamanı somutlaştırır.</p><h2>Günde 4–5 saat telefon kullanımı ömrün kaç yılını götürür?</h2><p>Günde 7,5 saat uyuyan bir insanın uyanık olduğu süre 16,5 saattir. Günde 4,5 saat ekran süresi kalan tüm uyanık ömrün yaklaşık %27,3&#x27;ünü tüketir; 28 yaşındaki biri için bu, kalan 52 yılın 9,8 yılının kesintisiz ekrana gitmesi demektir.</p>
+      
       <p class="tks-links"><a href="/salary/">Maaş Karşılaştırıcı</a> · <a href="/gross-to-net/">Brütten Nete & Vergi</a> · <a href="/inflation/">Enflasyon Hesaplama</a> · <a href="/minimum-wage/">Asgari Ücret</a> · <a href="/minimum-wage/2027/">2027 Asgari Ücret</a> · <a href="/kira-artis-orani/">Kira Artış Oranı</a> · <a href="/emekli-zammi/">Emekli Zammı</a> · <a href="/memur-zammi/">Memur Zammı</a> · <a href="/izin-planlayici/">İzin Planlayıcı</a> · <a href="/what-if/">Ya O Gün Alsaydım</a> · <a href="/habit-cost/">Alışkanlık Maliyeti</a> · <a href="/loan-erosion/">Taksit Erime</a> · <a href="/rent-vs-buy/">Ev mi Yatırım mı</a> · <a href="/car-vs-invest/">Araba mı Yatırım mı</a> · <a href="/income-percentile/">Gelir Dilimi</a> · <a href="/passive-income/">Pasif Gelir</a> · <a href="/savings-goal/">Birikim Hedefi</a> · <a href="/yks-simulator/">YKS / LGS Sıralama</a> · <a href="/embed/">Embed Widget'lar</a> · <a href="/">Futbol</a> · <a href="/draw-simulator/">Play-off Kura</a> · <a href="/fixtures/">Fikstürler</a> · <a href="/mac-tahmini/">Maç Tahminleri</a> · <a href="/super-lig/">Süper Lig</a> · <a href="/finance/">Finans</a> · <a href="/money-size/">Paranın Boyutu</a> · <a href="/inflation/">Enflasyon</a> · <a href="/minimum-wage/2027/">2027 Asgari Ücret</a> · <a href="/kira-artis-orani/">Kira Artış Oranı</a> · <a href="/emekli-zammi/">Emekli Zammı</a> · <a href="/memur-zammi/">Memur Zammı</a> · <a href="/izin-planlayici/">İzin Planlayıcı</a> · <a href="/embed/">Embed Widget'lar</a> · <a href="/simulators/">Tüm Simülatörler</a> · <a href="/privacy/">Gizlilik</a></p>
     </div>
   </div>
