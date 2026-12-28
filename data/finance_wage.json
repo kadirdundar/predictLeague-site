@@ -1,7 +1,7 @@
 {
-  "netMonthlyWageTry": 28075.5,
-  "wageYear": 2026,
-  "wageSource": "Resmî Gazete 26.12.2025, sayı 33119",
+  "netMonthlyWageTry": 36521.1,
+  "wageYear": 2027,
+  "wageSource": "Resmî Gazete 25.12.2026, sayı 33471",
   "usdTry": 51.5492,
   "rateDate": "2026-12-25",
   "rateSource": "TCMB döviz satış kuru",
@@ -29,6 +29,7 @@
     "2023": 8506.8,
     "2024": 17002.12,
     "2025": 22104.67,
-    "2026": 28075.5
+    "2026": 28075.5,
+    "2027": 36521.1
   }
 }
