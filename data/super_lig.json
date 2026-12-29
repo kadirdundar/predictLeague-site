@@ -1728,17 +1728,6 @@
    "status": "STATUS_SCHEDULED"
   },
   {
-   "id": 401888210,
-   "kickoff": "2027-01-16T10:30Z",
-   "timeValid": true,
-   "homeTeamId": 7656,
-   "awayTeamId": 996,
-   "homeGoals": null,
-   "awayGoals": null,
-   "isFinished": false,
-   "status": "STATUS_SCHEDULED"
-  },
-  {
    "id": 401888361,
    "kickoff": "2027-01-16T13:00Z",
    "timeValid": true,
@@ -1761,11 +1750,11 @@
    "status": "STATUS_SCHEDULED"
   },
   {
-   "id": 401888208,
+   "id": 401888210,
    "kickoff": "2027-01-17T10:30Z",
    "timeValid": true,
-   "homeTeamId": 995,
-   "awayTeamId": 6870,
+   "homeTeamId": 7656,
+   "awayTeamId": 996,
    "homeGoals": null,
    "awayGoals": null,
    "isFinished": false,
@@ -1783,11 +1772,11 @@
    "status": "STATUS_SCHEDULED"
   },
   {
-   "id": 401888211,
+   "id": 401888212,
    "kickoff": "2027-01-17T13:00Z",
    "timeValid": true,
-   "homeTeamId": 9078,
-   "awayTeamId": 7914,
+   "homeTeamId": 20729,
+   "awayTeamId": 11429,
    "homeGoals": null,
    "awayGoals": null,
    "isFinished": false,
@@ -1805,11 +1794,22 @@
    "status": "STATUS_SCHEDULED"
   },
   {
-   "id": 401888212,
+   "id": 401888208,
    "kickoff": "2027-01-18T17:00Z",
    "timeValid": true,
-   "homeTeamId": 20729,
-   "awayTeamId": 11429,
+   "homeTeamId": 995,
+   "awayTeamId": 6870,
+   "homeGoals": null,
+   "awayGoals": null,
+   "isFinished": false,
+   "status": "STATUS_SCHEDULED"
+  },
+  {
+   "id": 401888211,
+   "kickoff": "2027-01-18T17:00Z",
+   "timeValid": true,
+   "homeTeamId": 9078,
+   "awayTeamId": 7914,
    "homeGoals": null,
    "awayGoals": null,
    "isFinished": false,
