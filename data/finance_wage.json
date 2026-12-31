@@ -2,10 +2,10 @@
   "netMonthlyWageTry": 36521.1,
   "wageYear": 2027,
   "wageSource": "Resmî Gazete 25.12.2026, sayı 33471",
-  "usdTry": 51.701,
-  "rateDate": "2026-12-30",
+  "usdTry": 51.6922,
+  "rateDate": "2026-12-31",
   "rateSource": "TCMB döviz satış kuru",
-  "eurTry": 54.8758,
+  "eurTry": 54.7361,
   "historySource": "ÇSGB ve Resmî Gazete Ocak ayı net asgari ücret serisi (bekâr işçi, 2008-2021 AGİ dahil)",
   "history": {
     "2005": 350.15,
