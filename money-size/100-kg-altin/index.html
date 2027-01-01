@@ -12,12 +12,11 @@
   <link rel="alternate" hreflang="es" href="https://www.stagesimulator.com/es/money-size/100-kg-oro/" />
   <link rel="alternate" hreflang="x-default" href="https://www.stagesimulator.com/en/money-size/100-kg-gold/" />
   <base href="/" />
-  <!-- Blazor shell: the build fills these with the runtime preload and the fingerprinted file names (.NET 10) -->
-  <link href="_framework/dotnet.58qgo2fkft.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=" />
+  <link rel="stylesheet" href="/css/cash.css" />
   <script type="importmap">{
   "imports": {
     "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
-    "./_framework/dotnet.js": "./_framework/dotnet.58qgo2fkft.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.7rty9a2060.js",
     "./_framework/dotnet.native.js": "./_framework/dotnet.native.bbiwzaak48.js",
     "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.l54crp4aof.js"
   },
@@ -25,8 +24,8 @@
   "integrity": {
     "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
     "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
-    "./_framework/dotnet.58qgo2fkft.js": "sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=",
-    "./_framework/dotnet.js": "sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=",
+    "./_framework/dotnet.7rty9a2060.js": "sha256-I/zNcJX+Ba5vddTgBE7SXnlXEd0N4O8j84a1FaxSil4=",
+    "./_framework/dotnet.js": "sha256-I/zNcJX+Ba5vddTgBE7SXnlXEd0N4O8j84a1FaxSil4=",
     "./_framework/dotnet.native.bbiwzaak48.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.native.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.runtime.js": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE=",
@@ -42,11 +41,6 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://www.stagesimulator.com/og/money-size-100-kg-altin.png" />
-  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/css/fonts.css" />
-  <link rel="stylesheet" href="/css/icons.css" />
-  <link rel="stylesheet" href="css/app.css" />
-  <link href="PredictLeague.styles.css" rel="stylesheet" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <script src="/js/analytics.js" async></script>
   <script type="application/ld+json">
@@ -149,7 +143,9 @@
     <div class="mzs-shell">
       <div class="mzs-badge">Ölçekli para hesaplayıcı</div>
       <h1>100 kg altın ne kadar yer kaplar?</h1>
+
       <dl class="mzs-quick"><div><dt>Ağırlık</dt><dd>100 kg</dd></div><div><dt>Hacim</dt><dd>5,176 L (eşdeğer küp kenarı 17 cm)</dd></div><div><dt>Valiz</dt><dd>Tek kabin valizine sığar</dd></div></dl>
+
       <p>Kısa cevap: 100 kg altın, 100 adet 1 kg'lık külçeye denk gelir ve içindeki altın bugünkü fiyatla yaklaşık 598 milyon TL eder; sıkıca istiflense kenarı 17 cm olan bir küp olur (bir kabin valizine sığar). Bir otomobil bagajına (450 L) sığar, bagajın %1 kadarını doldurur. Tek sıra üst üste dizilse 87 cm yükseklik eder. <a href='/money-size/'>Kendi tutarını hesapla →</a></p>
 
       <nav aria-label="Para hesapları"><h2>Diğer para hesapları</h2><ul><li><a href="/money-size/1-milyon-tl/">1 milyon TL kaç deste ve kaç valiz eder?</a></li><li><a href="/money-size/10-milyon-tl/">10 milyon TL kaç kilo gelir?</a></li><li><a href="/money-size/1-milyon-dolar/">1 milyon dolar kaç kilo eder?</a></li><li><a href="/money-size/250-milyon-tl/">250 milyon TL ne kadar yer kaplar?</a></li><li><a href="/money-size/1-milyar-tl/">1 milyar TL ne kadar yer kaplar?</a></li><li><a href="/money-size/2-milyar-tl/">2 milyar TL ne kadar yer kaplar?</a></li><li><a href="/money-size/1-milyar-dolar/">1 milyar dolar kaç uçak doldurur?</a></li><li><a href="/money-size/para-yuksekligi/">Para üst üste dizilirse ne kadar yükselir?</a></li></ul></nav>
@@ -180,7 +176,15 @@
       }
     }(window.location));
   </script>
-  <script src="/js/share.js" defer></script>
+  <template id="cash-runtime">
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/css/fonts.css" />
+  <link rel="stylesheet" href="/css/icons.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <link href="PredictLeague.styles.css" rel="stylesheet" />
+  <script src="/js/share-loader.js"></script>
   <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+  </template>
+  <script src="/js/cash.js"></script>
 </body>
 </html>

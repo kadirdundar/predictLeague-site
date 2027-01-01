@@ -13,11 +13,18 @@
     if (loaded) return;
     loaded = true;
     gtag('js', new Date());
-    gtag('config', GA_ID);
+    // Avoid exposing shared amounts and prediction codes in automatic page metadata.
+    var pageUrl = new URL(location.origin + location.pathname);
+    new URLSearchParams(location.search).forEach(function (value, key) {
+      if (/^(utm_\w+|gclid|dclid|gbraid|wbraid)$/i.test(key)) pageUrl.searchParams.append(key, value);
+    });
+    gtag('config', GA_ID, {page_location: pageUrl.href,
+      page_referrer: document.referrer.split(/[?#]/)[0]});
     var s = document.createElement('script');
     s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     document.head.appendChild(s);
+    measureExperience();
   }
 
   // Removes _ga / _ga_* cookies left over from an earlier "Accept" (set on the registrable domain)
@@ -41,9 +48,70 @@
 
   // Named conversion events (see seo/brief.md). Dropped silently without consent.
   window.plTrack = function (name, params) {
-    if (!loaded) return;
+    if (!loaded) return false;
     gtag('event', name, params || {});
+    return true;
   };
+
+  // Start only after consent. No input, query string, error message or stack is included.
+  function measureExperience() {
+    const route = location.pathname;
+    const tool = route.includes('/money-size') ? 'money' : route === '/' ? 'football' : 'other';
+    const send = (name, params) => window.plTrack(name, {tool, ...params});
+    let failed = false;
+    function reportError(kind) {
+      if (failed) return;
+      failed = true;
+      send('app_error', {error_kind:kind});
+    }
+    window.addEventListener('error', () => reportError('script'));
+    window.addEventListener('unhandledrejection', () => reportError('promise'));
+    const app = document.getElementById('app');
+    function detectReady(observed = false) {
+      const target = document.querySelector('#cash:not([hidden]) #cash-amount, .mz-input, .pl-comp-card, #pl-team-search, .pl-view-tabs');
+      if (!target) return false;
+      const stage = target.id === 'cash-amount' ? 'quick' : target.matches('.mz-input') ? 'visual' : 'league';
+      send('tool_ready', {stage});
+      const mark = performance.getEntriesByName(stage === 'quick' ? 'calculator-ready' : 'league-picker-ready')[0];
+      // For late consent only send a timestamp if the application measured actual readiness.
+      if (mark || observed) {
+        send('ready_' + stage, {value:Math.round(mark?.startTime ?? performance.now())});
+      }
+      return true;
+    }
+    function observeTool() {
+      if (tool === 'other' || detectReady()) return;
+      const observer = new MutationObserver(() => { if (detectReady(true)) observer.disconnect(); });
+      observer.observe(app || document.body, {subtree:true, childList:true, attributes:true, attributeFilter:['hidden']});
+      setTimeout(()=>observer.disconnect(),60000);
+    }
+    function watchBlazor() {
+      const error = document.getElementById('blazor-error-ui');
+      if (!error) return;
+      const observer = new MutationObserver(() => {
+        if (getComputedStyle(error).display !== 'none') {
+          reportError('blazor');
+          observer.disconnect();
+        }
+      });
+      observer.observe(error,{attributes:true,attributeFilter:['class','style']});
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchBlazor, {once:true});
+    else watchBlazor();
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', observeTool, {once:true});
+    else observeTool();
+    import('/js/vendor/web-vitals.js').then(({onLCP,onINP,onCLS}) => {
+      function record(metric) {
+        send('vital_' + metric.name.toLowerCase(), {
+          value: Math.round(metric.value * (metric.name === 'CLS' ? 1000 : 1)),
+          rating: metric.rating, non_interaction:true
+        });
+      }
+      onLCP(record);
+      onINP(record);
+      onCLS(record);
+    }).catch(()=>{}); // A blocked optional metric should not affect the simulator.
+  }
 
   // A static landing page can have several links to the same simulator.
   var teamPage = location.pathname.match(/^\/teams\/(cl|el|ecl)\/([a-z0-9-]+)\/?$/);

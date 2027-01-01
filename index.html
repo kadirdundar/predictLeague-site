@@ -84,8 +84,19 @@
     <script src="/js/analytics.js" async></script>
     
     <base href="/" />
-    <!-- Filled at build time with preload links for the .NET runtime files, so they download in parallel with the page -->
-    <link href="_framework/dotnet.58qgo2fkft.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=" />
+
+    <script>
+      // Overlap an explicitly requested competition with WebAssembly startup.
+      (() => {
+        const q = new URLSearchParams(location.search);
+        const id = (q.get('comp') || q.get('league') || '').toLowerCase();
+        const code = new Map([['cl','cl'],['ucl','cl'],['el','el'],['uel','el'],['ecl','ecl'],['uecl','ecl']]).get(id);
+        if (!code) return;
+        const link = document.createElement('link');
+        Object.assign(link, {rel:'preload', as:'fetch', crossOrigin:'anonymous', href:'/data/'+code+'_data.json'});
+        document.head.append(link);
+      })();
+    </script>
     
     <!-- Everything the first paint needs comes from this origin: no third-party CSS or font requests -->
     <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -98,7 +109,7 @@
     <script type="importmap">{
   "imports": {
     "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.w3qd1tpl0e.js",
-    "./_framework/dotnet.js": "./_framework/dotnet.58qgo2fkft.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.7rty9a2060.js",
     "./_framework/dotnet.native.js": "./_framework/dotnet.native.bbiwzaak48.js",
     "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.l54crp4aof.js"
   },
@@ -106,8 +117,8 @@
   "integrity": {
     "./_framework/blazor.webassembly.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
     "./_framework/blazor.webassembly.w3qd1tpl0e.js": "sha256-lDXsDYFgm62F+YUvxES7IOTCXYpiHpU3uR45YdC6mq4=",
-    "./_framework/dotnet.58qgo2fkft.js": "sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=",
-    "./_framework/dotnet.js": "sha256-O8elPAi5XfCUztsDmHul/Ya6760oIq8xYeSGS/1jbjc=",
+    "./_framework/dotnet.7rty9a2060.js": "sha256-I/zNcJX+Ba5vddTgBE7SXnlXEd0N4O8j84a1FaxSil4=",
+    "./_framework/dotnet.js": "sha256-I/zNcJX+Ba5vddTgBE7SXnlXEd0N4O8j84a1FaxSil4=",
     "./_framework/dotnet.native.bbiwzaak48.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.native.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
     "./_framework/dotnet.runtime.js": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE=",
@@ -187,6 +198,13 @@
     </script>
     <!-- Critical Inline CSS for Zero-CLS Pre-hydration Skeleton -->
     <style>
+        .pl-shell.league-start { overflow-y:auto; text-align:center; font-size:13px; line-height:1.9 }
+        .league-start .pl-comp-grid { flex:none; overflow:visible }
+        .league-start a { text-decoration:none; color:#1654ab }
+        .league-start a.pl-comp-card { color:inherit; min-width:0; overflow-wrap:anywhere }
+        .league-start details { margin:0 16px; border-top:1px solid #dedfe4; text-align:left }
+        .league-start summary { cursor:pointer; padding:12px 0; text-align:center }
+        .league-start [data-tools] { padding:12px; font-weight:700 }
         @keyframes pl-pulse {
             0%, 100% { opacity: 1; transform: scale(1); }
             50% { opacity: 0.45; transform: scale(0.995); }
@@ -198,6 +216,34 @@
 </head>
 
 <body>
+    <template id="league-choice">
+        <div class="pl-page">
+            <div class="pl-shell league-start">
+                <div class="pl-picker-header"><span class="pl-picker-title"></span></div>
+                <div class="pl-comp-grid">
+                    <a class="pl-comp-card" href="/?comp=cl">
+                        <div class="comp-badge"><img src="/images/leagues/cl.png" alt="" width="48" height="48"></div>
+                        <div class="comp-info"><span class="comp-name"></span><span class="comp-meta"></span></div>
+                    </a>
+                    <a class="pl-comp-card" href="/?comp=el">
+                        <div class="comp-badge"><img src="/images/leagues/el.png" alt="" width="48" height="48"></div>
+                        <div class="comp-info"><span class="comp-name"></span><span class="comp-meta"></span></div>
+                    </a>
+                    <a class="pl-comp-card" href="/?comp=ecl">
+                        <div class="comp-badge"><img src="/images/leagues/ecl.png" alt="" width="48" height="48"></div>
+                        <div class="comp-info"><span class="comp-name"></span><span class="comp-meta"></span></div>
+                    </a>
+                </div>
+                <nav data-turkey>
+                    <a href="/super-lig/">🇹🇷 Süper Lig şampiyonluk ihtimalleri</a><br>
+                    <a href="/super-lig/fenerbahce/">Fenerbahçe</a> · <a href="/super-lig/galatasaray/">Galatasaray</a> ·
+                    <a href="/super-lig/besiktas/">Beşiktaş</a> · <a href="/super-lig/trabzonspor/">Trabzonspor</a>
+                </nav>
+                <a data-tools href="/simulators/"></a>
+                <details><summary></summary></details>
+            </div>
+        </div>
+    </template>
     <div id="app">
         <!-- Pre-hydration Zero-CLS App Shell & Skeleton for Crawlers & Instant Fast Paint -->
         <div class="pl-page">
@@ -236,7 +282,7 @@
                     </div>
 
                     <!-- Accessible Semantic Content for Search Bots & Fast Indexing (Googlebot, Bingbot, etc.) -->
-                    <div style="margin-top: auto; padding: 12px 6px; font-size: 12px; line-height: 1.55; color: #475569; text-align: left; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px;">
+                    <div id="league-directory" style="margin-top: auto; padding: 12px 6px; font-size: 12px; line-height: 1.55; color: #475569; text-align: left; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px;">
                         <h1 style="font-size: 16px; font-weight: 800; margin: 0 0 6px 0; color: #0F172A; text-align: center;">PredictLeague — Europa League Simulator, Champions League & Conference League Predictor 2026/27</h1>
                         <p style="margin: 0 0 8px 0; color: #334155; font-size: 12px; text-align: center;">
                             Simulate UEFA Europa League, Champions League & Conference League 2026/27 standings with 1,000 Monte Carlo runs. Predict match scores and analyze Top 8 & Play-off qualification chances.
@@ -360,8 +406,11 @@
         }
       }(window.location));
     </script>
-    <script src="js/share.js" defer></script>
-    <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+    <template id="league-runtime">
+        <script src="js/share-loader.js"></script>
+        <script src="_framework/blazor.webassembly.w3qd1tpl0e.js"></script>
+    </template>
+    <script src="/js/league-start.js"></script>
     <!-- Cloudflare Web Analytics -->
     <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5ea3236666c34c3dbd894419a28924d4"}'></script>
     <!-- End Cloudflare Web Analytics -->
